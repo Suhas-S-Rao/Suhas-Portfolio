@@ -1,0 +1,58 @@
+{
+    "intro": {
+        "title": "Professional Experience",
+        "subtitle": "Building systems. Leading teams. Creating impact.",
+        "illustration": "/images/illustrations/experience.jpeg",
+        "quote": "Leadership is not about being in charge, it's about taking care of those in your charge."
+    },
+    "experiences": [
+        {
+            "company": "Capgemini",
+            "role": "Senior Software Analyst",
+            "location": "Bengaluru, India",
+            "period": "2025(May) - 2025(Oct)",
+            "logo": "/images/companies/capgemini.svg",
+            "responsibilities": [
+                "Worked on enterprise applications using Java, Spring Boot and React.",
+                "Collaborated with product owners and business stakeholders.",
+                "Mentored junior developers and conducted code reviews.",
+                "Contributed to sprint planning, release activities and CI/CD."
+            ]
+        },
+        {
+            "company": "Accenture",
+            "role": "Software Engineer",
+            "location": "Bengaluru, India",
+            "period": "2020(Nov) - 2025(Apr)",
+            "logo": "/images/companies/accenture.svg",
+            "responsibilities": [
+                "Developed and maintained scalable web applications.",
+                "Worked with cross-functional teams for feature delivery.",
+                "Improved system performance and automated workflows.",
+                "Gained experience in agile methodology and DevOps practices."
+            ]
+        }
+    ],
+    "achievements": [
+        {
+            "title": "5+",
+            "description": "Projects Delivered",
+            "icon": "briefcase-business"
+        },
+        {
+            "title": "10+",
+            "description": "Team Members Mentored",
+            "icon": "users"
+        },
+        {
+            "title": "2",
+            "description": "Product Initiatives",
+            "icon": "package"
+        },
+        {
+            "title": "100%",
+            "description": "Delivery Success",
+            "icon": "check"
+        }
+    ]
+}

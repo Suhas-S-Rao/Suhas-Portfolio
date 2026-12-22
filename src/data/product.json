@@ -1,0 +1,76 @@
+{
+    "intro": {
+        "title": "From Ideas to Impact",
+        "subtitle": "Bridging business needs, technology and people.",
+        "illustration": "/images/illustrations/product.jpg"
+    },
+    "steps": [
+        {
+            "title": "Product Thinking",
+            "description": "Understand user needs and market opportunities.",
+            "icon": "target"
+        },
+        {
+            "title": "Requirements",
+            "description": "Turn ideas into clear, actionable requirements.",
+            "icon": "users"
+        },
+        {
+            "title": "Roadmap",
+            "description": "Plan, prioritize and track progress.",
+            "icon": "calendar-check"
+        },
+        {
+            "title": "Stakeholders",
+            "description": "Communicate, align and drive consensus.",
+            "icon": "user-round"
+        },
+        {
+            "title": "Execution",
+            "description": "Deliver with focus, measure and iterate.",
+            "icon": "clipboard-check"
+        }
+    ],
+    "stages": [
+        {
+            "label": "Strategy",
+            "icon": "diamond"
+        },
+        {
+            "label": "Planning",
+            "icon": "diamond"
+        },
+        {
+            "label": "Execution",
+            "icon": "settings"
+        },
+        {
+            "label": "Growth",
+            "icon": "diamond"
+        }
+    ],
+    "contributions": [
+        {
+            "title": "Deyaka Billing System",
+            "description": "Built a complete offline invoicing solution for auditors.",
+            "category": "Desktop App",
+            "icon": "building-2",
+            "href": "/projects/deyaka"
+        },
+        {
+            "title": "Rent Billing Software",
+            "description": "Designed a multi-tenant rent management system.",
+            "category": "Desktop App",
+            "icon": "house",
+            "href": "/projects/rent-billing"
+        },
+        {
+            "title": "Academic Portfolio Site",
+            "description": "Developed a professional website with admin panel.",
+            "category": "Web App",
+            "icon": "panel-top",
+            "href": "/projects/academic-profile"
+        }
+    ],
+    "quote": "Great products solve real problems and create lasting value."
+}

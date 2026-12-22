@@ -1,0 +1,41 @@
+{
+    "intro": {
+        "title": "Leading People. Building Teams.",
+        "description": "I believe in empowering people, fostering collaboration and creating an environment where everyone grows.",
+        "illustration": "/images/illustrations/leadership.jpg",
+        "caption": "Great teams build great products.",
+        "quote": "I lead by example, listen to others, and believe in building people as much as building products."
+    },
+    "skills": [
+        {
+            "title": "Team Leadership",
+            "description": "Guide, support and inspire teams to achieve their best.",
+            "icon": "users"
+        },
+        {
+            "title": "Code Reviews",
+            "description": "Improve code quality and share knowledge.",
+            "icon": "code"
+        },
+        {
+            "title": "Mentoring",
+            "description": "Help juniors grow and build strong engineering practices.",
+            "icon": "graduation-cap"
+        },
+        {
+            "title": "Release Management",
+            "description": "Plan and execute releases with confidence.",
+            "icon": "rocket"
+        },
+        {
+            "title": "Sprint Planning",
+            "description": "Align teams, set goals and ensure smooth delivery.",
+            "icon": "calendar-check"
+        },
+        {
+            "title": "Cross-functional Collaboration",
+            "description": "Work with product, design and business for better outcomes.",
+            "icon": "send"
+        }
+    ]
+}

@@ -1,0 +1,74 @@
+{
+    "intro": {
+        "title": "Projects I've Built",
+        "subtitle": "A collection of real-world projects that solve problems, deliver value, and showcase my technical and product thinking.",
+        "illustration": "/images/illustrations/project.jpg",
+        "quote": "Turning ideas into real-world solutions"
+    },
+    "categories": ["All", "Desktop", "Web", "Others"],
+    "projects": [
+        {
+            "title": "Deyaka Invoice System",
+            "category": "Desktop",
+            "description": "A desktop application for auditors to manage clients, create invoices and generate reports. Works completely offline with an embedded SQLite database.",
+            "technologies": ["Desktop App", "Electron", "SQLite"],
+            "image": "/images/projects/deyaka.png",
+            "primaryButton": {
+                "label": "View Details",
+                "href": "/projects/deyaka"
+            },
+            "secondaryButton": {
+                "label": "Source Code",
+                "href": "https://github.com/your-username/deyaka"
+            },
+            "features": [
+                {
+                    "label": "Client Management",
+                    "icon": "users"
+                },
+                {
+                    "label": "Billing & Invoices",
+                    "icon": "file-text"
+                },
+                {
+                    "label": "Reports & Analytics",
+                    "icon": "chart-no-axes-combined"
+                },
+                {
+                    "label": "Offline & Private",
+                    "icon": "shield-check"
+                }
+            ]
+        },
+        {
+            "title": "Rent Billing Software",
+            "category": "Desktop",
+            "description": "Manage houses, owners, tenants, agreements and rent collection with a dedicated billing system.",
+            "technologies": ["Desktop App", "Electron", "SQLite"],
+            "image": "/images/projects/rent-billing.png",
+            "primaryButton": {
+                "label": "View Details",
+                "href": "/projects/rent-billing"
+            },
+            "secondaryButton": {
+                "label": "Source Code",
+                "href": "https://github.com/your-username/rent-billing"
+            }
+        },
+        {
+            "title": "Academic Profile Website",
+            "category": "Web",
+            "description": "Personal academic website with an admin panel for Dr. Chandan H R, showcasing research, publications and academic activities.",
+            "technologies": ["Web App", "React", "TypeScript"],
+            "image": "/images/projects/academic-profile.png",
+            "primaryButton": {
+                "label": "View Details",
+                "href": "/projects/academic-profile"
+            },
+            "secondaryButton": {
+                "label": "Source Code",
+                "href": "https://github.com/your-username/academic-profile"
+            }
+        }
+    ]
+}

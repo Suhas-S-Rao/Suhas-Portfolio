@@ -1,0 +1,51 @@
+{
+    "intro": {
+        "title": "Tools I Work With",
+        "subtitle": "Combination of technical skills and leadership capabilities.",
+        "illustration": "/images/illustrations/skills.jpeg",
+        "quote": "Always learning. Always improving"
+    },
+    "categories": [
+        {
+            "title": "Languages",
+            "icon": "code",
+            "skills": ["Java", "Python", "TypeScript", "SQL"]
+        },
+        {
+            "title": "Frontend",
+            "icon": "settings",
+            "skills": ["React", "Next.js", "HTML", "CSS", "Tailwind CSS"]
+        },
+        {
+            "title": "Backend",
+            "icon": "server",
+            "skills": ["Node.js", "FastAPI", "Express.js"]
+        },
+        {
+            "title": "Databases",
+            "icon": "database",
+            "skills": ["SQLite", "PostgreSQL", "MongoDB"]
+        },
+        {
+            "title": "Tools & DevOps",
+            "icon": "workflow",
+            "skills": ["Git", "Docker", "AWS", "Linux", "Postman"]
+        },
+        {
+            "title": "Methodologies",
+            "icon": "shield-check",
+            "skills": ["Agile", "Scrum", "CI/CD", "Jira", "Confluence"]
+        }
+    ],
+    "leadership": {
+        "title": "Leadership & Management",
+        "skills": [
+            { "title": "Team Leadership" },
+            { "title": "Mentoring" },
+            { "title": "Project Management" },
+            { "title": "Product Strategy" },
+            { "title": "Communication" },
+            { "title": "Problem Solving" }
+        ]
+    }
+}

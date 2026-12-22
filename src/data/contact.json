@@ -1,0 +1,57 @@
+{
+    "intro": {
+        "title": "Let's Build Something Great",
+        "description": "Have a project in mind, a question or just want to connect? I'd love to hear from you.",
+        "illustration": "/images/illustrations/contact.jpeg"
+    },
+    "details": [
+        {
+            "title": "Email",
+            "value": "suhas@example.com",
+            "note": "(Coming soon)",
+            "icon": "mail"
+        },
+        {
+            "title": "Phone",
+            "value": "+91 96765 43210",
+            "note": "(Coming soon)",
+            "icon": "phone"
+        },
+        {
+            "title": "Location",
+            "value": "Bengaluru, India",
+            "note": "(Available for remote)",
+            "icon": "map-pin"
+        }
+    ],
+    "socials": [
+        {
+            "title": "LinkedIn",
+            "icon": "linkedin",
+            "href": "#"
+        },
+        {
+            "title": "GitHub",
+            "icon": "github",
+            "href": "#"
+        },
+        {
+            "title": "Twitter",
+            "icon": "twitter",
+            "href": "#"
+        },
+        {
+            "title": "Portfolio",
+            "icon": "external-link",
+            "href": "#"
+        }
+    ],
+    "form": {
+        "namePlaceholder": "Your Name *",
+        "emailPlaceholder": "Your Email *",
+        "subjectPlaceholder": "Subject",
+        "messagePlaceholder": "Your Message *",
+        "buttonLabel": "Send Message"
+    },
+    "closingMessage": "Let's connect and create something amazing!"
+}

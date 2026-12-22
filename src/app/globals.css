@@ -1,0 +1,179 @@
+@import "tailwindcss";
+
+/* ========================================
+   DESIGN TOKENS
+======================================== */
+
+:root {
+    /* Background */
+    --background: #ffffff;
+    --foreground: #172b4d;
+
+    /* Primary */
+    --primary: #38bdf8;
+    --primary-dark: #0284c7;
+    --primary-light: #7dd3fc;
+
+    /* Sky */
+    --sky-50: #f0f9ff;
+    --sky-100: #e0f2fe;
+    --sky-200: #bae6fd;
+    --sky-300: #7dd3fc;
+
+    /* Text */
+    --text-primary: #172b4d;
+    --text-secondary: #52647d;
+    --text-muted: #8293a8;
+
+    /* Surface */
+    --surface: #ffffff;
+    --surface-soft: #f8fcff;
+    --border: #dceefa;
+
+    /* Effects */
+    --shadow-soft: 0 8px 30px rgba(56, 189, 248, 0.1);
+    --shadow-card: 0 4px 18px rgba(30, 64, 100, 0.08);
+
+    /* Layout */
+    --container-width: 1280px;
+}
+
+/* ========================================
+   TAILWIND THEME
+======================================== */
+
+@theme inline {
+    --color-background: var(--background);
+    --color-foreground: var(--foreground);
+
+    --color-primary: var(--primary);
+    --color-primary-dark: var(--primary-dark);
+    --color-primary-light: var(--primary-light);
+
+    --color-sky-50: var(--sky-50);
+    --color-sky-100: var(--sky-100);
+    --color-sky-200: var(--sky-200);
+    --color-sky-300: var(--sky-300);
+
+    --color-text-primary: var(--text-primary);
+    --color-text-secondary: var(--text-secondary);
+    --color-text-muted: var(--text-muted);
+
+    --color-surface: var(--surface);
+    --color-surface-soft: var(--surface-soft);
+    --color-border: var(--border);
+}
+
+/* ========================================
+   BASE STYLES
+======================================== */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--background);
+    color: var(--foreground);
+    font-family: Arial, Helvetica, sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+html,
+body {
+    height: 100%;
+    overflow: hidden;
+}
+
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+button {
+    cursor: pointer;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+/* ========================================
+   REUSABLE LAYOUT
+======================================== */
+
+.page-container {
+    width: 100%;
+    max-width: var(--container-width);
+    margin-inline: auto;
+    padding: 72px;
+}
+
+.section-spacing {
+    padding-block: 64px;
+}
+
+/* ========================================
+   RESPONSIVE
+======================================== */
+
+@media (max-width: 768px) {
+    .page-container {
+        padding: 30px;
+    }
+
+    .section-spacing {
+        padding-block: 40px;
+    }
+}
+
+@media (max-width: 480px) {
+    .page-container {
+        padding: 24px;
+    }
+
+    .section-spacing {
+        padding-block: 32px;
+    }
+}
+
+/* ========================================
+   SCROLL BAR
+======================================== */
+
+main {
+    scrollbar-width: thin;
+    scrollbar-color: #7dd3fc #f0f9ff;
+}
+
+main::-webkit-scrollbar {
+    width: 10px;
+}
+
+main::-webkit-scrollbar-track {
+    background: #ffffff;
+    border-left: 1px solid #e0f2fe;
+}
+
+main::-webkit-scrollbar-thumb {
+    background: linear-gradient(180deg, #38bdf8 0%, #0ea5e9 100%);
+    border-radius: 9999px;
+    border: 2px solid #ffffff;
+}
+
+main::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(180deg, #0ea5e9 0%, #0284c7 100%);
+}
+
+main::-webkit-scrollbar-thumb:active {
+    background: #0369a1;
+}
+
+.scroll-container {
+    height: 100vh;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scroll-behavior: auto;
+}

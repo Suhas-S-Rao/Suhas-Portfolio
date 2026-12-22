@@ -1,0 +1,38 @@
+{
+    "hero": {
+        "heading": ["Software Developer", "Technical Lead", "Product Manager"],
+        "subtitle": "Turning ideas into real-world solutions.",
+        "description": "I build scalable software, lead high-performing teams, and drive product success through technology, collaboration and a mindset of continuous learning.",
+        "primaryButton": {
+            "label": "Explore My Journey",
+            "href": "/experience"
+        },
+        "secondaryButton": {
+            "label": "Download Resume",
+            "href": "/resume.pdf"
+        },
+        "illustration": "/images/illustrations/hero-island.jpeg"
+    },
+    "roles": [
+        {
+            "title": "Deliver",
+            "description": "Products & Impact",
+            "icon": "package-check"
+        },
+        {
+            "title": "Manage",
+            "description": "Plan & Execute",
+            "icon": "calendar-check"
+        },
+        {
+            "title": "Lead",
+            "description": "Build & Mentor",
+            "icon": "users"
+        },
+        {
+            "title": "Develop",
+            "description": "Code & Build",
+            "icon": "code"
+        }
+    ]
+}
