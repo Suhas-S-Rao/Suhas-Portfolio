@@ -6,6 +6,16 @@ import leadership from "@/data/leadership.json";
 import product from "@/data/product.json";
 import project from "@/data/project.json";
 import skills from "@/data/skills.json";
+import {
+    aboutSchema,
+    contactSchema,
+    experienceSchema,
+    homeSchema,
+    leadershipSchema,
+    productSchema,
+    projectsSchema,
+    skillsSchema,
+} from "@/types/schemas";
 
 import type {
     AboutData,
@@ -18,11 +28,11 @@ import type {
     SkillsData,
 } from "@/types/types";
 
-export const homeData: HomeData = home as HomeData;
-export const aboutData: AboutData = about as AboutData;
-export const experienceData: ExperienceData = experience as ExperienceData;
-export const projectData: ProjectsData = project as ProjectsData;
-export const leadershipData: LeadershipData = leadership as LeadershipData;
-export const productData: ProductData = product as ProductData;
-export const skillsData: SkillsData = skills as SkillsData;
-export const contactData: ContactData = contact as ContactData;
+export const homeData = homeSchema.parse(home);
+export const aboutData = aboutSchema.parse(about);
+export const experienceData = experienceSchema.parse(experience);
+export const projectData = projectsSchema.parse(project);
+export const leadershipData = leadershipSchema.parse(leadership);
+export const productData = productSchema.parse(product);
+export const skillsData = skillsSchema.parse(skills);
+export const contactData = contactSchema.parse(contact);
