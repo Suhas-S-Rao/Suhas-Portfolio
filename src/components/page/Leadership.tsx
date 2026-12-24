@@ -8,7 +8,7 @@ const LeadershipPage = () => {
     const { intro, skills } = leadershipData;
     return (
         <>
-            <PageBackground src={intro.illustration} priority />
+            <PageBackground src={intro.illustration} />
             <div className="page-container">
                 <PageHeader
                     title={intro.title}

@@ -11,7 +11,7 @@ export default function About() {
     const { intro, highlights, journey, education } = aboutData;
     return (
         <>
-            <PageBackground src={intro.illustration} priority />
+            <PageBackground src={intro.illustration} />
             <div className="page-container">
                 <PageHeader
                     title={intro.title}
@@ -40,7 +40,7 @@ export default function About() {
                                         key={`${item.period}-${item.role}`}
                                         className="flex gap-4"
                                     >
-                                        <div className="bg-surface relative z-10 flex h-6 w-6 shrink-0 items-center justify-center rounded-full border-2 border-sky-400 text-sky-500">
+                                        <div className="bg-surface relative z-10 flex h-6 w-6 shrink-0 items-center justify-center rounded-full border-2 border-sky-400 text-sky-600">
                                             <DynamicIcon
                                                 name="circle-dot"
                                                 size={16}
@@ -50,7 +50,7 @@ export default function About() {
                                             <p className="text-sm font-bold text-sky-600 sm:text-base">
                                                 {item.period}
                                             </p>
-                                            <h3 className="mt-1 text-sm font-bold text-black sm:text-base">
+                                            <h3 className="text-text-primary mt-1 text-base font-bold md:text-lg">
                                                 {item.role}
                                             </h3>
                                             <p className="text-text-primary mt-1 max-w-2xl text-sm leading-6">

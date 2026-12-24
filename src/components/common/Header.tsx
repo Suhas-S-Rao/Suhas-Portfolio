@@ -58,16 +58,19 @@ export default function Header() {
     }, []);
 
     useEffect(() => {
-        const handleHashChange = () => {
+        const handleLocationChange = () => {
             const id = window.location.hash.slice(1);
+
             if (navigation.some((item) => item.id === id)) {
                 scrollToSection(id, false);
             }
         };
-        handleHashChange();
-        window.addEventListener("hashchange", handleHashChange);
+        handleLocationChange();
+        window.addEventListener("hashchange", handleLocationChange);
+        window.addEventListener("popstate", handleLocationChange);
         return () => {
-            window.removeEventListener("hashchange", handleHashChange);
+            window.removeEventListener("hashchange", handleLocationChange);
+            window.removeEventListener("popstate", handleLocationChange);
         };
     }, [scrollToSection]);
 
@@ -195,7 +198,7 @@ export default function Header() {
                 <a
                     href="/resume.pdf"
                     download
-                    className="hocus:bg-sky-800 bg-surface-soft0 hidden shrink-0 items-center gap-2 rounded-full px-4 py-2 text-xs font-semibold text-white transition lg:flex"
+                    className="hocus:bg-sky-800 bg-surface-soft hidden shrink-0 items-center gap-2 rounded-full px-4 py-2 text-xs font-semibold text-white transition lg:flex"
                 >
                     <Download size={14} />
                     Resume
@@ -239,7 +242,7 @@ export default function Header() {
                             href="/resume.pdf"
                             download
                             onClick={() => setMenuOpen(false)}
-                            className="bg-surface-soft0 mt-2 flex items-center justify-center gap-2 rounded-full px-4 py-3 text-sm font-semibold text-white"
+                            className="bg-surface-soft mt-2 flex items-center justify-center gap-2 rounded-full px-4 py-3 text-sm font-semibold text-white"
                         >
                             <Download size={16} />
                             Download Resume

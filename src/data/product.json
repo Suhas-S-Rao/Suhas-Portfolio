@@ -35,40 +35,43 @@
     "stages": [
         {
             "label": "Strategy",
-            "icon": "diamond"
+            "icon": "compass"
         },
         {
             "label": "Planning",
-            "icon": "diamond"
+            "icon": "clipboard-list"
         },
         {
             "label": "Execution",
-            "icon": "settings"
+            "icon": "cog"
         },
         {
             "label": "Growth",
-            "icon": "diamond"
+            "icon": "trending-up"
         }
     ],
     "contributions": [
         {
-            "title": "Deyaka Billing System",
-            "description": "Built a complete offline invoicing solution for auditors.",
+            "title": "Deyaka Invoice System",
+            "description": "Designed and developed an offline invoicing solution for auditors.",
             "category": "Desktop App",
+            "status": "Completed",
             "icon": "building-2",
             "href": "/projects/deyaka"
         },
         {
             "title": "Rent Billing Software",
-            "description": "Designed a multi-tenant rent management system.",
+            "description": "Designed the billing workflows and architecture for a multi-tenant rent management system.",
             "category": "Desktop App",
+            "status": "Completed",
             "icon": "house",
             "href": "/projects/rent-billing"
         },
         {
-            "title": "Academic Portfolio Site",
-            "description": "Developed a professional website with admin panel.",
+            "title": "Academic Profile Website",
+            "description": "Developed a professional academic website with content management capabilities.",
             "category": "Web App",
+            "status": "Completed",
             "icon": "panel-top",
             "href": "/projects/academic-profile"
         }

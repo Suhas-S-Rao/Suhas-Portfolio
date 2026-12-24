@@ -38,17 +38,17 @@ const InfoCard = ({ details, background = "white" }: InfoCardProps) => {
                 </div>
             )}
             <div className="flex flex-col justify-center gap-1">
-                <h2 className="text-sm font-bold">{details.title}</h2>
+                <h3 className="text-sm font-bold">{details.title}</h3>
                 {details.description && (
                     <p
-                        className={`text-xs leading-5 ${isDark ? "text-slate-300" : "text-text-secondary"}`}
+                        className={`text-sm leading-5 ${isDark ? "text-slate-300" : "text-text-secondary"}`}
                     >
                         {details.description}
                     </p>
                 )}
                 {details.note && (
                     <p
-                        className={`text-xs ${
+                        className={`text-sm ${
                             isDark ? "text-slate-400" : "text-text-muted"
                         }`}
                     >

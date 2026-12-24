@@ -10,7 +10,7 @@ export default function ExperiencePage() {
     const { intro, experiences, achievements } = experienceData;
     return (
         <>
-            <PageBackground src={intro.illustration} priority />
+            <PageBackground src={intro.illustration} />
             <div className="page-container">
                 <PageHeader title={intro.title} subtitle={intro.subtitle} />
                 {experiences.map((item) => (
@@ -39,11 +39,11 @@ export default function ExperiencePage() {
                         </div>
                         <div className="text-text-muted mt-3 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm">
                             <span className="flex items-center gap-1.5">
-                                <span className="text-sky-500">●</span>
+                                <span className="text-sky-600">●</span>
                                 {item.location}
                             </span>
                             <span className="flex items-center gap-1.5">
-                                <span className="text-sky-500">◷</span>
+                                <span className="text-sky-600">◷</span>
                                 {item.period}
                             </span>
                         </div>

@@ -1,6 +1,10 @@
 {
     "hero": {
-        "heading": ["Software Developer", "Technical Lead", "Product Manager"],
+        "heading": [
+            "Software Developer",
+            "Technical Lead",
+            "Aspiring Product Manager"
+        ],
         "subtitle": "Turning ideas into real-world solutions.",
         "description": "I build scalable software, lead high-performing teams, and drive product success through technology, collaboration and a mindset of continuous learning.",
         "primaryButton": {

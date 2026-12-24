@@ -120,6 +120,7 @@ export const productStageSchema = z.object({
 export const productContributionSchema = z.object({
     title: z.string(),
     description: z.string(),
+    status: z.enum(["Completed", "In Progress"]),
     category: z.string(),
     icon: iconSchema,
     href: z.string().optional(),
@@ -147,12 +148,23 @@ export const projectSchema = z.object({
     primaryButton: buttonSchema,
     secondaryButton: buttonSchema.optional(),
     features: z.array(z.string()).optional(),
+    status: z.enum(["Completed", "In Progress"]),
+    year: z.string(),
+    responsibilities: z.array(z.string()),
+    outcomes: z.array(z.string()).optional(),
+});
+
+const otherProjectSchema = z.object({
+    title: z.string(),
+    icon: iconSchema,
+    href: z.string(),
 });
 
 export const projectsSchema = z.object({
     intro: introSchema,
     categories: z.array(projectCategorySchema),
     projects: z.array(projectSchema),
+    otherProjects: z.array(otherProjectSchema),
 }) satisfies z.ZodType<ProjectsData>;
 
 // -----------------------------------------------------------------------------
@@ -172,10 +184,7 @@ export const leadershipSkillItemSchema = z.object({
 export const skillsSchema = z.object({
     intro: introSchema,
     categories: z.array(skillCategorySchema),
-    leadership: z.object({
-        title: z.string(),
-        skills: z.array(leadershipSkillItemSchema),
-    }),
+    skills: z.array(leadershipSkillItemSchema),
 }) satisfies z.ZodType<SkillsData>;
 
 // -----------------------------------------------------------------------------

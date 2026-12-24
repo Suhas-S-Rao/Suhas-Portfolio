@@ -11,7 +11,7 @@ const ProductPage = () => {
     const { intro, steps, stages, contributions } = productData;
     return (
         <>
-            <PageBackground src={intro.illustration} priority />
+            <PageBackground src={intro.illustration} />
             <div className="page-container">
                 <PageHeader title={intro.title} subtitle={intro.subtitle} />
                 <div className="grid items-center gap-8 lg:grid-cols-2">
@@ -32,7 +32,7 @@ const ProductPage = () => {
                                         <div className="absolute top-16 bottom-0 left-8 w-0.5 translate-y-6 bg-sky-300" />
                                     )}
                                     <div>
-                                        <h3 className="text-lg font-bold text-blue-950">
+                                        <h3 className="text-text-primary text-lg font-bold">
                                             {step.title}
                                         </h3>
                                         <p className="text-text-secondary mt-1 text-sm leading-6">
@@ -53,7 +53,7 @@ const ProductPage = () => {
                                     <DynamicIcon name={stage.icon} size={26} />
                                 </div>
 
-                                <h3 className="text-base font-semibold text-blue-950">
+                                <h3 className="text-text-primary text-base font-semibold">
                                     {stage.label}
                                 </h3>
                             </div>
@@ -74,7 +74,7 @@ const ProductPage = () => {
                                             size={22}
                                         />
                                     </div>
-                                    <h3 className="font-bold text-blue-950">
+                                    <h3 className="text-text-primary text-base font-bold md:text-lg">
                                         {item.title}
                                     </h3>
                                 </div>

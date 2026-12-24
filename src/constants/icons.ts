@@ -1,3 +1,4 @@
+import { Github, Linkedin, Twitter } from "lucide-brands";
 import {
     ArrowLeft,
     ArrowRight,
@@ -8,12 +9,17 @@ import {
     Check,
     CircleDot,
     ClipboardCheck,
+    ClipboardList,
     Code,
+    Cog,
+    Compass,
     Database,
     Diamond,
     Download,
+    FolderCode,
     GraduationCap,
     House,
+    LayoutTemplate,
     Lightbulb,
     type LucideIcon,
     Mail,
@@ -29,12 +35,11 @@ import {
     Settings,
     ShieldCheck,
     Target,
-    User,
+    TrendingUp,
     UserRound,
     Users,
     Workflow,
 } from "lucide-react";
-import { Github, Linkedin, Twitter } from "lucide-brands";
 export const ICONS = {
     "briefcase-business": BriefcaseBusiness,
     users: Users,
@@ -49,7 +54,6 @@ export const ICONS = {
     target: Target,
     award: Award,
     quote: Quote,
-    user: User,
     mail: Mail,
     phone: Phone,
     location: MapPin,
@@ -72,6 +76,12 @@ export const ICONS = {
     github: Github,
     linkedin: Linkedin,
     twitter: Twitter,
+    compass: Compass,
+    "clipboard-list": ClipboardList,
+    cog: Cog,
+    "trending-up": TrendingUp,
+    "layout-template": LayoutTemplate,
+    "folder-code": FolderCode,
 } satisfies Record<string, LucideIcon>;
 
 export type IconKey = keyof typeof ICONS;

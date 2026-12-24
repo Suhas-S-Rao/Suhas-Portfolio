@@ -25,17 +25,12 @@
         {
             "title": "LinkedIn",
             "icon": "linkedin",
-            "href": "#"
+            "href": "https://www.linkedin.com/in/suhas-s-rao-861516135/"
         },
         {
             "title": "GitHub",
             "icon": "github",
-            "href": "#"
-        },
-        {
-            "title": "Twitter",
-            "icon": "twitter",
-            "href": "#"
+            "href": "https://github.com/Suhas-S-Rao?tab=repositories"
         }
     ],
     "form": {

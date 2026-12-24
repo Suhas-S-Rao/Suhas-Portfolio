@@ -10,7 +10,7 @@
             "company": "Capgemini",
             "role": "Senior Software Analyst",
             "location": "Bengaluru, India",
-            "period": "2025(May) - 2025(Oct)",
+            "period": "May 2025 - Oct 2025",
             "logo": "/images/companies/capgemini.svg",
             "responsibilities": [
                 "Worked on enterprise applications using Java, Spring Boot and React.",
@@ -23,7 +23,7 @@
             "company": "Accenture",
             "role": "Software Engineer",
             "location": "Bengaluru, India",
-            "period": "2020(Nov) - 2025(Apr)",
+            "period": "Nov 2020 - Apr 2025",
             "logo": "/images/companies/accenture.svg",
             "responsibilities": [
                 "Developed and maintained scalable web applications.",
@@ -50,8 +50,8 @@
             "icon": "package"
         },
         {
-            "title": "100%",
-            "description": "Delivery Success",
+            "title": "End-to-End",
+            "description": "Delivery Ownership",
             "icon": "check"
         }
     ]

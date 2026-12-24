@@ -13,7 +13,7 @@ const Hero = () => {
             <div className="m-0 flex h-full max-w-2xl flex-col gap-10 p-10 sm:mx-auto sm:items-center sm:px-8 sm:pt-14 lg:mx-[clamp(2rem,7vw,6.25rem)] lg:items-start lg:gap-4 lg:px-10">
                 {" "}
                 <BackgroundBlur>
-                    <h1 className="text-3xl leading-[1.2] font-bold text-black sm:text-4xl lg:text-5xl">
+                    <h1 className="text-text-primary text-3xl leading-[1.2] font-bold sm:text-4xl lg:text-5xl">
                         {hero.heading.map((line, index) => (
                             <span key={`${line}-${index}`} className="block">
                                 {line}
@@ -29,7 +29,7 @@ const Hero = () => {
                     <div className="flex w-full flex-wrap items-center gap-3">
                         <a
                             href={hero.primaryButton.href}
-                            className="hocus:bg-sky-800 bg-surface-soft0 inline-flex items-center gap-2 rounded-full px-5 py-3 text-sm font-semibold text-white shadow-md shadow-sky-200 transition"
+                            className="hocus:bg-sky-800 bg-surface-soft inline-flex items-center gap-2 rounded-full px-5 py-3 text-sm font-semibold text-white shadow-md shadow-sky-200 transition"
                         >
                             {hero.primaryButton.label}
                             <DynamicIcon name="arrow-right" size={16} />
@@ -57,7 +57,7 @@ const Hero = () => {
                                     />
                                 </div>
                                 <div className="min-w-0 space-y-1">
-                                    <h3 className="text-sm font-bold text-black">
+                                    <h3 className="text-text-primary text-base font-bold md:text-lg">
                                         {role.title}
                                     </h3>
                                     <p className="text-sm font-medium text-slate-900">

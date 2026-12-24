@@ -10,7 +10,7 @@ const ContactPage = () => {
     const { intro, details, socials, form, closingMessage } = contactData;
     return (
         <>
-            <PageBackground src={intro.illustration} priority />
+            <PageBackground src={intro.illustration} />
             <div className="page-container">
                 <PageHeader
                     title={intro.title}
@@ -31,7 +31,7 @@ const ContactPage = () => {
                                         />
                                     </div>
                                     <div className="min-w-0">
-                                        <h3 className="text-lg font-bold text-blue-950">
+                                        <h3 className="text-text-primary text-lg font-bold">
                                             {detail.title}
                                         </h3>
                                         {detail.title === "Email" ? (
@@ -64,7 +64,7 @@ const ContactPage = () => {
                                     href={social.href}
                                     target="_blank"
                                     rel="noreferrer"
-                                    className="hocus:text-sky-500 text-primary-dark inline-flex items-center gap-2 text-sm font-medium transition"
+                                    className="hocus:text-sky-600 text-primary-dark inline-flex items-center gap-2 text-sm font-medium transition"
                                 >
                                     <DynamicIcon name={social.icon} size={19} />
                                     {social.title}
@@ -79,6 +79,7 @@ const ContactPage = () => {
                         <input
                             type="text"
                             name="name"
+                            maxLength={50}
                             required
                             placeholder={form.namePlaceholder}
                             className="bg-surface/50 h-14 w-full rounded-xl border border-sky-200 px-5 text-sm text-slate-700 transition outline-none placeholder:text-slate-400 focus:border-sky-400 focus:ring-2 focus:ring-sky-100"
@@ -87,6 +88,7 @@ const ContactPage = () => {
                         <input
                             type="email"
                             name="email"
+                            maxLength={254}
                             required
                             placeholder={form.emailPlaceholder}
                             className="bg-surface/50 h-14 w-full rounded-xl border border-sky-200 px-5 text-sm text-slate-700 transition outline-none placeholder:text-slate-400 focus:border-sky-400 focus:ring-2 focus:ring-sky-100"
@@ -95,6 +97,7 @@ const ContactPage = () => {
                         <input
                             type="text"
                             name="subject"
+                            maxLength={100}
                             placeholder={form.subjectPlaceholder}
                             className="bg-surface/50 h-14 w-full rounded-xl border border-sky-200 px-5 text-sm text-slate-700 transition outline-none placeholder:text-slate-400 focus:border-sky-400 focus:ring-2 focus:ring-sky-100"
                         />
@@ -103,13 +106,14 @@ const ContactPage = () => {
                             name="message"
                             required
                             rows={5}
+                            maxLength={1000}
                             placeholder={form.messagePlaceholder}
                             className="bg-surface/50 w-full resize-y rounded-xl border border-sky-200 px-5 py-4 text-sm text-slate-700 transition outline-none placeholder:text-slate-400 focus:border-sky-400 focus:ring-2 focus:ring-sky-100"
                         />
 
                         <button
                             type="submit"
-                            className="hocus:bg-sky-800 bg-surface-soft0 flex h-14 items-center justify-center gap-3 rounded-xl px-6 text-sm font-semibold text-white shadow-md shadow-sky-200 transition"
+                            className="hocus:bg-sky-800 bg-surface-soft flex h-14 items-center justify-center gap-3 rounded-xl px-6 text-sm font-semibold text-white shadow-md shadow-sky-200 transition"
                         >
                             {form.buttonLabel}
                             <DynamicIcon name="send" size={20} />

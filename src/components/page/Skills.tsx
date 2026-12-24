@@ -6,10 +6,10 @@ import Quote from "../common/Quote";
 import SectionHeader from "../common/SectionHeader";
 
 const SkillsPage = () => {
-    const { intro, categories, leadership } = skillsData;
+    const { intro, categories, skills } = skillsData;
     return (
         <>
-            <PageBackground src={intro.illustration} priority />
+            <PageBackground src={intro.illustration} />
             <div className="page-container flex flex-col gap-5">
                 <PageHeader title={intro.title} subtitle={intro.subtitle} />
                 <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
@@ -25,7 +25,7 @@ const SkillsPage = () => {
                                         size={24}
                                     />
                                 </div>
-                                <h2 className="text-xl font-bold text-blue-950">
+                                <h2 className="text-text-primary text-xl font-bold">
                                     {category.title}
                                 </h2>
                             </div>
@@ -44,7 +44,7 @@ const SkillsPage = () => {
                 </div>
                 <SectionHeader title="Leadership & Management" />
                 <div className="flex flex-wrap gap-4">
-                    {leadership.skills.map((skill) => (
+                    {skills.map((skill) => (
                         <span
                             key={skill.title}
                             className="border-border bg-surface/85 text-primary-dark rounded-full border px-8 py-3 text-sm font-medium"

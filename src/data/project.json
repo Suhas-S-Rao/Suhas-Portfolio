@@ -17,16 +17,21 @@
                 "label": "View Details",
                 "href": "/projects/deyaka"
             },
-            "secondaryButton": {
-                "label": "Source Code",
-                "href": "https://github.com/your-username/deyaka"
-            },
             "features": [
                 "Client Management",
                 "Billing & Invoices",
                 "Reports & Analytics",
                 "Offline & Private"
-            ]
+            ],
+            "status": "Completed",
+            "year": "2026",
+            "responsibilities": [
+                "Designed and developed the offline desktop application.",
+                "Implemented client management and invoice generation.",
+                "Integrated SQLite for local data storage.",
+                "Implemented reporting functionality."
+            ],
+            "outcomes": []
         },
         {
             "title": "Rent Billing Software",
@@ -38,10 +43,16 @@
                 "label": "View Details",
                 "href": "/projects/rent-billing"
             },
-            "secondaryButton": {
-                "label": "Source Code",
-                "href": "https://github.com/your-username/rent-billing"
-            }
+            "status": "In Progress",
+            "year": "2026 - Present",
+            "responsibilities": [
+                "Designed the database architecture.",
+                "Developed property, owner and tenant management.",
+                "Implemented tenancy and rental agreement management.",
+                "Developed recurring charges and billing modules.",
+                "Implemented payment tracking and dashboard functionality."
+            ],
+            "outcomes": []
         },
         {
             "title": "Academic Profile Website",
@@ -53,10 +64,38 @@
                 "label": "View Details",
                 "href": "/projects/academic-profile"
             },
-            "secondaryButton": {
-                "label": "Source Code",
-                "href": "https://github.com/your-username/academic-profile"
-            }
+            "status": "Completed",
+            "year": "2026",
+            "responsibilities": [
+                "Designed and developed a responsive academic website.",
+                "Developed an admin panel for content management.",
+                "Implemented research and publication management.",
+                "Developed gallery and contact modules.",
+                "Integrated frontend components with backend APIs."
+            ],
+            "outcomes": []
+        }
+    ],
+    "otherProjects": [
+        {
+            "title": "API Services",
+            "icon": "server",
+            "href": "/projects/api"
+        },
+        {
+            "title": "UI Components",
+            "icon": "layout-template",
+            "href": "/projects/ui"
+        },
+        {
+            "title": "Open Source",
+            "icon": "github",
+            "href": "/projects/open-source"
+        },
+        {
+            "title": "Personal Projects",
+            "icon": "folder-code",
+            "href": "/projects/personal"
         }
     ]
 }

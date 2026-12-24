@@ -2,24 +2,18 @@
 
 import { projectData } from "@/lib/data";
 import type { ProjectCategory } from "@/types/types";
+import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
+import DynamicIcon from "../common/DynamicIcon";
 import PageBackground from "../common/PageBackground";
 import PageHeader from "../common/PageHeader";
 import Quote from "../common/Quote";
 import SectionHeader from "../common/SectionHeader";
 import Tag from "../common/Tags";
-import Image from "next/image";
-
-const otherProjects = [
-    { title: "API Services", icon: "⚒", href: "/projects/api" },
-    { title: "UI Components", icon: "▣", href: "/projects/ui" },
-    { title: "Open Source", icon: "◉", href: "/projects/open-source" },
-    { title: "Personal Projects", icon: "✿", href: "/projects/personal" },
-];
 
 const Projects = () => {
-    const { intro, categories, projects } = projectData;
+    const { intro, categories, projects, otherProjects } = projectData;
 
     const [activeCategory, setActiveCategory] = useState<
         ProjectCategory | "All"
@@ -32,7 +26,7 @@ const Projects = () => {
 
     return (
         <>
-            <PageBackground src={intro.illustration} priority />
+            <PageBackground src={intro.illustration} />
             <div className="page-container flex flex-col gap-5">
                 <PageHeader title={intro.title} subtitle={intro.subtitle} />
                 <div className="flex flex-wrap gap-2">
@@ -58,7 +52,7 @@ const Projects = () => {
                             className="shadow-card bg-surface/75 grid gap-6 overflow-hidden rounded-3xl p-5 backdrop-blur-xl sm:p-7 lg:grid-cols-2 lg:gap-8 lg:p-8"
                         >
                             <div className="flex flex-col justify-center space-y-5">
-                                <h2 className="text-3xl font-bold tracking-tight text-blue-950">
+                                <h2 className="text-text-primary text-3xl font-bold tracking-tight">
                                     {project.title}
                                 </h2>
                                 <div className="flex flex-wrap gap-2">
@@ -73,13 +67,12 @@ const Projects = () => {
                                 </p>
                                 {project.features && (
                                     <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
-                                        {" "}
                                         {project.features.map((feature) => (
                                             <div
                                                 key={feature}
                                                 className="text-text-secondary flex items-center gap-2 text-sm"
                                             >
-                                                <span className="text-sky-500">
+                                                <span className="text-sky-600">
                                                     ✦
                                                 </span>
                                                 {feature}
@@ -88,9 +81,57 @@ const Projects = () => {
                                     </div>
                                 )}
                                 <div className="flex flex-wrap gap-3">
+                                    <Tag size="sm">{project.status}</Tag>
+                                    <Tag size="sm">{project.year}</Tag>
+                                </div>
+
+                                <div className="space-y-3">
+                                    <h3 className="text-text-primary text-sm font-semibold">
+                                        My Responsibilities
+                                    </h3>
+
+                                    <ul className="text-text-secondary list-inside list-disc space-y-2 text-sm">
+                                        {project.responsibilities.map(
+                                            (item) => (
+                                                <li key={item}>{item}</li>
+                                            ),
+                                        )}
+                                    </ul>
+                                </div>
+
+                                {project.outcomes &&
+                                    project.outcomes?.length > 0 && (
+                                        <div className="space-y-3">
+                                            <h3 className="text-text-primary text-sm font-semibold">
+                                                Outcomes
+                                            </h3>
+
+                                            <ul className="text-text-secondary list-inside list-disc space-y-2 text-sm">
+                                                {project.outcomes.map(
+                                                    (item) => (
+                                                        <li key={item}>
+                                                            {item}
+                                                        </li>
+                                                    ),
+                                                )}
+                                            </ul>
+                                        </div>
+                                    )}
+                            </div>
+                            <div className="flex flex-col gap-5">
+                                <div className="relative aspect-[4/3] overflow-hidden rounded-2xl bg-gradient-to-br from-sky-200/80 via-blue-100 to-cyan-100">
+                                    <Image
+                                        src={project.image}
+                                        alt=""
+                                        fill
+                                        sizes="(max-width: 1024px) 100vw, 50vw"
+                                        className="rounded-2xl object-contain drop-shadow-2xl"
+                                    />
+                                </div>
+                                <div className="flex flex-wrap justify-between gap-3">
                                     <Link
                                         href={project.primaryButton.href}
-                                        className="hocus:-translate-y-1 hocus:bg-sky-800 bg-surface-soft0 rounded-full px-7 py-3.5 text-sm font-semibold text-white shadow-md shadow-sky-200 transition"
+                                        className="hocus:-translate-y-1 hocus:bg-sky-800 bg-surface-soft rounded-full px-7 py-3.5 text-sm font-semibold text-white shadow-md shadow-sky-200 transition"
                                     >
                                         {project.primaryButton.label} →
                                     </Link>
@@ -105,15 +146,6 @@ const Projects = () => {
                                         </Link>
                                     )}
                                 </div>
-                            </div>
-                            <div className="relative aspect-[4/3] overflow-hidden rounded-2xl bg-gradient-to-br from-sky-200/80 via-blue-100 to-cyan-100">
-                                <Image
-                                    src={project.image}
-                                    alt={project.title}
-                                    fill
-                                    sizes="(max-width: 1024px) 100vw, 50vw"
-                                    className="rounded-2xl object-contain drop-shadow-2xl"
-                                />
                             </div>
                         </article>
                     ))}
@@ -130,8 +162,8 @@ const Projects = () => {
                             key={item.title}
                             className="hocus:-translate-y-1 hocus:border-sky-300 hocus:bg-surface border-border bg-surface/75 flex items-center gap-4 rounded-2xl border p-4 transition"
                         >
-                            <span className="bg-primary-soft flex h-12 w-12 shrink-0 items-center justify-center rounded-full text-xl text-sky-600">
-                                {item.icon}
+                            <span className="bg-primary-soft flex h-12 w-12 shrink-0 items-center justify-center rounded-full text-sky-600">
+                                <DynamicIcon name={item.icon} size={24} />
                             </span>
 
                             <span className="text-sm font-semibold text-slate-700">

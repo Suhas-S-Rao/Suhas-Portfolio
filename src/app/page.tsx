@@ -1,3 +1,4 @@
+import Footer from "@/components/common/Footer";
 import Header from "@/components/common/Header";
 import About from "@/components/page/About";
 import ContactPage from "@/components/page/Contact";
@@ -77,6 +78,7 @@ const App = () => {
                 >
                     <ContactPage />
                 </section>
+                <Footer />
             </main>
         </div>
     );

@@ -100,6 +100,7 @@ export interface ProductContribution {
     title: string;
     description: string;
     category: string;
+    status: "Completed" | "In Progress";
     icon: IconKey;
     href?: string;
 }
@@ -126,12 +127,23 @@ export interface Project {
     primaryButton: Button;
     secondaryButton?: Button;
     features?: string[];
+    status: "Completed" | "In Progress";
+    year: string;
+    responsibilities: string[];
+    outcomes?: string[];
+}
+
+export interface OtherProject {
+    title: string;
+    icon: IconKey;
+    href: string;
 }
 
 export interface ProjectsData {
     intro: Intro;
     categories: ProjectCategory[];
     projects: Project[];
+    otherProjects: OtherProject[];
 }
 
 // -----------------------------------------------------------------------------
@@ -152,10 +164,7 @@ export interface LeadershipSkillItem {
 export interface SkillsData {
     intro: Intro;
     categories: SkillCategory[];
-    leadership: {
-        title: string;
-        skills: LeadershipSkillItem[];
-    };
+    skills: LeadershipSkillItem[];
 }
 
 // -----------------------------------------------------------------------------
