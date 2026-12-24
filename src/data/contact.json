@@ -7,20 +7,17 @@
     "details": [
         {
             "title": "Email",
-            "value": "suhas@example.com",
-            "note": "(Coming soon)",
+            "value": "suhassrao005@gmail.com",
             "icon": "mail"
         },
         {
             "title": "Phone",
-            "value": "+91 96765 43210",
-            "note": "(Coming soon)",
+            "value": "+91 70195 32563",
             "icon": "phone"
         },
         {
             "title": "Location",
-            "value": "Bengaluru, India",
-            "note": "(Available for remote)",
+            "value": "Mysuru, India",
             "icon": "map-pin"
         }
     ],

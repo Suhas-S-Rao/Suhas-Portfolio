@@ -32,16 +32,16 @@ const PageHeader = ({
 
     return (
         <div className="max-w-2xl space-y-5">
-            <h1 className="text-3xl font-bold tracking-tight text-slate-800 sm:text-4xl lg:text-5xl">
+            <h1 className="text-2xl font-bold tracking-tight text-slate-800 md:text-3xl">
                 {title}
             </h1>
             {subtitle && (
-                <p className="text-base font-medium text-sky-700 sm:text-lg">
+                <p className="text-xs font-medium text-sky-700 md:text-sm">
                     {subtitle}
                 </p>
             )}
             {description && (
-                <p className="text-sm leading-7 text-slate-900 sm:text-base">
+                <p className="text-sm leading-7 text-slate-900 md:text-base">
                     {description}
                 </p>
             )}

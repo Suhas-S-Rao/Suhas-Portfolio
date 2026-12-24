@@ -19,13 +19,13 @@ const SkillsPage = () => {
                     {categories.map((category) => (
                         <article
                             key={category.title}
-                            className="rounded-[22px] border border-sky-100 bg-white/70 p-6"
+                            className="rounded-2xl border border-sky-100 bg-white/90 p-5"
                         >
                             <div className="mb-4 flex items-center gap-5">
-                                <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-sky-100/80 text-sky-600">
+                                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-sky-100 text-sky-600">
                                     <DynamicIcon
                                         name={category.icon}
-                                        size={30}
+                                        size={24}
                                     />
                                 </div>
                                 <h2 className="text-xl font-bold text-blue-950">
@@ -36,7 +36,7 @@ const SkillsPage = () => {
                                 {category.skills.map((skill) => (
                                     <span
                                         key={skill}
-                                        className="rounded-full bg-sky-50 px-5 py-2.5 text-sm text-slate-700"
+                                        className="rounded-2xl bg-sky-100 font-bold px-5 py-2.5 text-sm text-slate-900"
                                     >
                                         {skill}
                                     </span>
@@ -50,7 +50,7 @@ const SkillsPage = () => {
                     {leadership.skills.map((skill) => (
                         <span
                             key={skill.title}
-                            className="rounded-full border border-sky-100 bg-white/70 px-8 py-3 text-sm font-medium text-sky-700"
+                            className="rounded-full border border-sky-100 bg-white/85 px-8 py-3 text-sm font-medium text-sky-700"
                         >
                             {skill.title}
                         </span>

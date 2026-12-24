@@ -1,9 +1,9 @@
 "use client";
 
-import { useCallback, useEffect, useState } from "react";
+import { Download, Menu, X } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { Menu, X, Download } from "lucide-react";
+import { useCallback, useEffect, useState } from "react";
 
 const navigation = [
     { label: "Home", href: "#hero", id: "hero" },

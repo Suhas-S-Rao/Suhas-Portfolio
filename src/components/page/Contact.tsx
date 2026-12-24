@@ -22,7 +22,7 @@ const ContactPage = () => {
                     <div className="rounded-2xl border border-sky-100 bg-white/75 p-5 shadow-sm backdrop-blur-md sm:p-6">
                         <div className="flex flex-col">
                             {details.map((detail) => (
-                                <div className="flex items-start gap-5 border-b border-sky-100 py-5 last:border-b-0">
+                                <div key={detail.title} className="flex items-start gap-5 border-b border-sky-100 py-5 last:border-b-0">
                                     <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full border border-sky-100 bg-sky-100/70 text-sky-600">
                                         <DynamicIcon
                                             name={detail.icon}
@@ -35,9 +35,6 @@ const ContactPage = () => {
                                         </h3>
                                         <p className="mt-1 text-base text-slate-600">
                                             {detail.value}
-                                        </p>
-                                        <p className="mt-2 text-sm text-slate-500">
-                                            {detail.note}
                                         </p>
                                     </div>
                                 </div>

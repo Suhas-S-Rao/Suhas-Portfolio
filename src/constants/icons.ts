@@ -6,6 +6,7 @@ import {
     CalendarCheck,
     Check,
     CircleDot,
+    ClipboardCheck,
     Code,
     Database,
     Download,
@@ -56,7 +57,10 @@ export const ICONS = {
     server: Server,
     database: Database,
     workflow: Workflow,
-    "Shield-check": ShieldCheck,
+    "shield-check": ShieldCheck,
+    "map-pin": MapPin,
+    "clipboard-check": ClipboardCheck,
+    "user-round": UserRound,
 } satisfies Record<string, LucideIcon>;
 
 export type IconKey = keyof typeof ICONS;
