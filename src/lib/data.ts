@@ -18,11 +18,11 @@ import type {
     SkillsData,
 } from "@/types/types";
 
-export const homeData = home as HomeData;
-export const aboutData = about as AboutData;
-export const experienceData = experience as ExperienceData;
-export const projectData = project as ProjectsData;
-export const leadershipData = leadership as LeadershipData;
-export const productData = product as ProductData;
-export const skillsData = skills as SkillsData;
-export const contactData = contact as ContactData;
+export const homeData: HomeData = home as HomeData;
+export const aboutData: AboutData = about as AboutData;
+export const experienceData: ExperienceData = experience as ExperienceData;
+export const projectData: ProjectsData = project as ProjectsData;
+export const leadershipData: LeadershipData = leadership as LeadershipData;
+export const productData: ProductData = product as ProductData;
+export const skillsData: SkillsData = skills as SkillsData;
+export const contactData: ContactData = contact as ContactData;

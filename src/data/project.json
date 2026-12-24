@@ -5,7 +5,7 @@
         "illustration": "/images/illustrations/project.jpg",
         "quote": "Turning ideas into real-world solutions"
     },
-    "categories": ["All", "Desktop", "Web", "Others"],
+    "categories": ["Desktop", "Web", "Others"],
     "projects": [
         {
             "title": "Deyaka Invoice System",

@@ -46,7 +46,7 @@ const Quote = ({
     const isDark = background === "black-transparent";
 
     if (!text) {
-        return;
+        return null;
     }
 
     return (

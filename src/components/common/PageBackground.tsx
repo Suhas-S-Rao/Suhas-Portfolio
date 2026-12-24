@@ -6,7 +6,7 @@ interface PageBackgroundProps {
 
 const PageBackground = ({ src }: PageBackgroundProps) => {
     if (!src) {
-        return;
+        return null;
     }
     return (
         <Image

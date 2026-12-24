@@ -35,7 +35,7 @@ const Projects = () => {
             <div className="page-container mx-auto flex max-w-7xl flex-col gap-5 px-5 pt-10 pb-12 sm:px-8 sm:pt-14 lg:px-10">
                 <PageHeader title={intro.title} subtitle={intro.subtitle} />
                 <div className="flex flex-wrap gap-2">
-                    {categories.map((category) => (
+                    {(["All", ...categories] as const).map((category) => (
                         <button
                             key={category}
                             type="button"

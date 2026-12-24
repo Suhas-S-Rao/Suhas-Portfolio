@@ -22,7 +22,7 @@ export default function About() {
                     description={intro.description}
                     button={{
                         label: "Download Resume",
-                        href: intro.resume ?? "",
+                        href: intro.resume,
                         download: true,
                         icon: "download",
                     }}

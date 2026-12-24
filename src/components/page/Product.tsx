@@ -50,8 +50,7 @@ const ProductPage = () => {
                 <SectionHeader title="Notable Product Contributions" />
                 <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
                     {contributions.map((item) => {
-                        const cardClassName =
-                            "group rounded-2xl bg-white p-5 transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-sky-300/50";
+                        const cardClassName = `group rounded-2xl bg-white p-5 ${item.href ? "transition duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-sky-300/50" : ""}`;
 
                         const cardDetails = (
                             <>

@@ -36,11 +36,6 @@
             "title": "Twitter",
             "icon": "twitter",
             "href": "#"
-        },
-        {
-            "title": "Portfolio",
-            "icon": "external-link",
-            "href": "#"
         }
     ],
     "form": {
