@@ -6,7 +6,6 @@ export interface Intro {
     subtitle?: string;
     description?: string;
     illustration?: string;
-    caption?: string;
     quote?: string;
 }
 

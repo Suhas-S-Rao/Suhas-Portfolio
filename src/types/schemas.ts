@@ -27,7 +27,6 @@ export const introSchema = z.object({
     subtitle: z.string().optional(),
     description: z.string().optional(),
     illustration: z.string().optional(),
-    caption: z.string().optional(),
     quote: z.string().optional(),
 });
 

@@ -1,6 +1,4 @@
 import { aboutData } from "@/lib/data";
-import type { AboutData } from "@/types/types";
-import { useState } from "react";
 import BackgroundBlur from "../common/BackgroundBlur";
 import DynamicIcon from "../common/DynamicIcon";
 import InfoCard from "../common/InfoCard";
@@ -10,12 +8,11 @@ import Quote from "../common/Quote";
 import SectionHeader from "../common/SectionHeader";
 
 export default function About() {
-    const [{ intro, highlights, journey, education }] =
-        useState<AboutData>(aboutData);
+    const { intro, highlights, journey, education } = aboutData;
     return (
         <>
-            <PageBackground src={intro.illustration} />
-            <div className="page-container mx-auto max-w-7xl space-y-5 pt-10 sm:pt-14">
+            <PageBackground src={intro.illustration} priority />
+            <div className="page-container">
                 <PageHeader
                     title={intro.title}
                     subtitle={intro.subtitle}
@@ -43,7 +40,7 @@ export default function About() {
                                         key={`${item.period}-${item.role}`}
                                         className="flex gap-4"
                                     >
-                                        <div className="relative z-10 flex h-6 w-6 shrink-0 items-center justify-center rounded-full border-2 border-sky-400 bg-white text-sky-500">
+                                        <div className="bg-surface relative z-10 flex h-6 w-6 shrink-0 items-center justify-center rounded-full border-2 border-sky-400 text-sky-500">
                                             <DynamicIcon
                                                 name="circle-dot"
                                                 size={16}
@@ -56,7 +53,7 @@ export default function About() {
                                             <h3 className="mt-1 text-sm font-bold text-black sm:text-base">
                                                 {item.role}
                                             </h3>
-                                            <p className="mt-1 max-w-2xl text-xs leading-6 text-slate-800 sm:text-sm">
+                                            <p className="text-text-primary mt-1 max-w-2xl text-sm leading-6">
                                                 {item.description}
                                             </p>
                                         </div>
@@ -65,11 +62,7 @@ export default function About() {
                             </div>
                         </div>
                     </BackgroundBlur>
-                    <Quote
-                        text={intro.quote}
-                        background="white-transparent"
-                        position="relative"
-                    />
+                    <Quote text={intro.quote} background="white-transparent" />
                 </div>
                 <SectionHeader title="Education" />
                 <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4">

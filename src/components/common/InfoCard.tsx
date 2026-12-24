@@ -15,9 +15,9 @@ interface InfoCardProps {
 }
 
 const backgroundStyles: Record<InfoCardBackground, string> = {
-    blur: "border-white/50 bg-white/50 text-slate-800 backdrop-blur-md",
-    white: "border-sky-100 bg-white text-slate-800",
-    "white-transparent": "border-white/50 bg-white/70 text-slate-800",
+    blur: "border-white/50 bg-surface/50 text-text-primary backdrop-blur-md",
+    white: "border-border bg-surface text-text-primary",
+    "white-transparent": "border-white/50 bg-surface/70 text-text-primary",
     "black-transparent": "border-white/30 bg-black/50 text-white",
 };
 
@@ -26,10 +26,10 @@ const InfoCard = ({ details, background = "white" }: InfoCardProps) => {
 
     return (
         <article
-            className={`flex w-full gap-3 rounded-xl border p-4 transition duration-300 hover:-translate-y-1 hover:shadow-lg sm:flex-col sm:p-5 lg:flex-row lg:items-center ${backgroundStyles[background]}`}
+            className={`flex w-full items-center gap-3 rounded-xl border p-4 transition duration-300 hover:-translate-y-1 hover:shadow-lg sm:p-5 ${backgroundStyles[background]}`}
         >
             {details.icon && (
-                <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-sky-100 text-sky-600">
+                <div className="bg-primary-soft flex h-14 w-14 shrink-0 items-center justify-center rounded-xl text-sky-600">
                     <DynamicIcon
                         name={details.icon}
                         size={22}
@@ -41,7 +41,7 @@ const InfoCard = ({ details, background = "white" }: InfoCardProps) => {
                 <h2 className="text-sm font-bold">{details.title}</h2>
                 {details.description && (
                     <p
-                        className={`text-xs leading-5 ${isDark ? "text-slate-200" : "text-slate-600"}`}
+                        className={`text-xs leading-5 ${isDark ? "text-slate-300" : "text-text-secondary"}`}
                     >
                         {details.description}
                     </p>
@@ -49,7 +49,7 @@ const InfoCard = ({ details, background = "white" }: InfoCardProps) => {
                 {details.note && (
                     <p
                         className={`text-xs ${
-                            isDark ? "text-slate-400" : "text-slate-500"
+                            isDark ? "text-slate-400" : "text-text-muted"
                         }`}
                     >
                         {details.note}

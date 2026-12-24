@@ -5,9 +5,6 @@ type TagVariant = "solid" | "soft" | "outline" | "glass";
 
 interface TagProps {
     children: ReactNode;
-    bg?: string;
-    color?: string;
-    border?: string;
     size?: TagSize;
     variant?: TagVariant;
     rounded?: string;
@@ -21,17 +18,14 @@ const sizeClasses: Record<TagSize, string> = {
 };
 
 const variantClasses: Record<TagVariant, string> = {
-    solid: "border-transparent",
-    soft: "border-transparent",
-    outline: "bg-transparent",
-    glass: "backdrop-blur-md",
+    solid: "border border-transparent bg-sky-600 text-white",
+    soft: "border border-transparent bg-primary-soft text-sky-800",
+    outline: "border border-sky-600 bg-transparent text-primary-dark",
+    glass: "border border-white/50 bg-surface/50 text-sky-800 backdrop-blur-md",
 };
 
 const Tag = ({
     children,
-    bg = "bg-sky-200",
-    color = "text-sky-800",
-    border = "border border-sky-100",
     size = "md",
     variant = "soft",
     rounded = "rounded-full",
@@ -39,7 +33,7 @@ const Tag = ({
 }: TagProps) => {
     return (
         <span
-            className={`inline-flex items-center justify-center font-medium whitespace-nowrap ${bg} ${color} ${border} ${sizeClasses[size]} ${variantClasses[variant]} ${rounded} ${className}`}
+            className={`inline-flex max-w-full items-center justify-center font-medium break-words whitespace-normal ${sizeClasses[size]} ${variantClasses[variant]} ${rounded} ${className}`}
         >
             {children}
         </span>

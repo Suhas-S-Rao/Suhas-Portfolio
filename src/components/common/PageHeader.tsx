@@ -21,7 +21,7 @@ const PageHeader = ({
     button,
 }: PageHeaderProps) => {
     const buttonClasses =
-        "inline-flex items-center gap-2 rounded-full bg-sky-500 px-5 py-3 text-sm font-semibold text-white shadow-md shadow-sky-200 transition hover:bg-sky-600";
+        "inline-flex items-center gap-2 rounded-full bg-surface-soft0 px-5 py-3 text-sm font-semibold text-white shadow-md shadow-sky-200 transition hocus:bg-sky-800";
 
     const buttonContent = button && (
         <>
@@ -32,11 +32,11 @@ const PageHeader = ({
 
     return (
         <div className="max-w-2xl space-y-5">
-            <h1 className="text-2xl font-bold tracking-tight text-slate-800 md:text-3xl">
+            <h1 className="text-text-primary text-2xl font-bold tracking-tight md:text-3xl">
                 {title}
             </h1>
             {subtitle && (
-                <p className="text-xs font-medium text-sky-700 md:text-sm">
+                <p className="text-primary-dark text-sm font-medium">
                     {subtitle}
                 </p>
             )}

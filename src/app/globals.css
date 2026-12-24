@@ -13,6 +13,7 @@
     --primary: #38bdf8;
     --primary-dark: #0284c7;
     --primary-light: #7dd3fc;
+    --primary-soft: var(--sky-100);
 
     /* Sky */
     --sky-50: #f0f9ff;
@@ -30,12 +31,11 @@
     --surface-soft: #f8fcff;
     --border: #dceefa;
 
-    /* Effects */
-    --shadow-soft: 0 8px 30px rgba(56, 189, 248, 0.1);
-    --shadow-card: 0 4px 18px rgba(30, 64, 100, 0.08);
-
     /* Layout */
     --container-width: 1280px;
+
+    /* Header */
+    --header-height: 68px;
 }
 
 /* ========================================
@@ -49,6 +49,7 @@
     --color-primary: var(--primary);
     --color-primary-dark: var(--primary-dark);
     --color-primary-light: var(--primary-light);
+    --color-primary-soft: var(--primary-soft);
 
     --color-sky-50: var(--sky-50);
     --color-sky-100: var(--sky-100);
@@ -62,6 +63,9 @@
     --color-surface: var(--surface);
     --color-surface-soft: var(--surface-soft);
     --color-border: var(--border);
+    /* Shadows */
+    --shadow-soft: 0 8px 30px rgba(56, 189, 248, 0.1);
+    --shadow-card: 0 4px 18px rgba(30, 64, 100, 0.08);
 }
 
 /* ========================================
@@ -95,9 +99,8 @@ button {
     cursor: pointer;
 }
 
-img {
-    display: block;
-    max-width: 100%;
+button:disabled {
+    cursor: not-allowed;
 }
 
 /* ========================================
@@ -108,7 +111,12 @@ img {
     width: 100%;
     max-width: var(--container-width);
     margin-inline: auto;
-    padding: 72px;
+    padding: clamp(24px, 5vw, 72px);
+    padding-top: clamp(40px, 6vw, 56px);
+}
+
+.page-container > :not(:last-child) {
+    margin-bottom: calc(var(--spacing) * 5);
 }
 
 .section-spacing {
@@ -120,20 +128,12 @@ img {
 ======================================== */
 
 @media (max-width: 768px) {
-    .page-container {
-        padding: 30px;
-    }
-
     .section-spacing {
         padding-block: 40px;
     }
 }
 
 @media (max-width: 480px) {
-    .page-container {
-        padding: 24px;
-    }
-
     .section-spacing {
         padding-block: 32px;
     }
@@ -157,14 +157,24 @@ main::-webkit-scrollbar-track {
     border-left: 1px solid #e0f2fe;
 }
 
+main {
+    scrollbar-width: thin;
+    scrollbar-color: var(--sky-300) var(--sky-50);
+}
+
+main::-webkit-scrollbar-track {
+    background: var(--surface);
+    border-left: 1px solid var(--sky-100);
+}
+
 main::-webkit-scrollbar-thumb {
-    background: linear-gradient(180deg, #38bdf8 0%, #0ea5e9 100%);
+    background: linear-gradient(180deg, var(--primary) 0%, #0ea5e9 100%);
     border-radius: 9999px;
-    border: 2px solid #ffffff;
+    border: 2px solid var(--surface);
 }
 
 main::-webkit-scrollbar-thumb:hover {
-    background: linear-gradient(180deg, #0ea5e9 0%, #0284c7 100%);
+    background: linear-gradient(180deg, #0ea5e9 0%, var(--primary-dark) 100%);
 }
 
 main::-webkit-scrollbar-thumb:active {
@@ -177,3 +187,23 @@ main::-webkit-scrollbar-thumb:active {
     overscroll-behavior: contain;
     scroll-behavior: auto;
 }
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+@layer base {
+    :where(a, button, input, textarea, select):focus-visible {
+        outline: 2px solid var(--color-sky-600);
+        outline-offset: 3px;
+    }
+}
+
+@custom-variant hocus (&:hover, &:focus-visible);

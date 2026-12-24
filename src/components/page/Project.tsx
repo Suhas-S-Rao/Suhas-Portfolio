@@ -1,13 +1,15 @@
 "use client";
 
 import { projectData } from "@/lib/data";
-import type { Project, ProjectCategory, ProjectsData } from "@/types/types";
+import type { ProjectCategory } from "@/types/types";
 import Link from "next/link";
 import { useState } from "react";
 import PageBackground from "../common/PageBackground";
 import PageHeader from "../common/PageHeader";
+import Quote from "../common/Quote";
 import SectionHeader from "../common/SectionHeader";
 import Tag from "../common/Tags";
+import Image from "next/image";
 
 const otherProjects = [
     { title: "API Services", icon: "⚒", href: "/projects/api" },
@@ -17,8 +19,7 @@ const otherProjects = [
 ];
 
 const Projects = () => {
-    const [{ intro, categories, projects }] =
-        useState<ProjectsData>(projectData);
+    const { intro, categories, projects } = projectData;
 
     const [activeCategory, setActiveCategory] = useState<
         ProjectCategory | "All"
@@ -31,8 +32,8 @@ const Projects = () => {
 
     return (
         <>
-            <PageBackground src={intro.illustration} />
-            <div className="page-container mx-auto flex max-w-7xl flex-col gap-5 px-5 pt-10 pb-12 sm:px-8 sm:pt-14 lg:px-10">
+            <PageBackground src={intro.illustration} priority />
+            <div className="page-container flex flex-col gap-5">
                 <PageHeader title={intro.title} subtitle={intro.subtitle} />
                 <div className="flex flex-wrap gap-2">
                     {(["All", ...categories] as const).map((category) => (
@@ -42,8 +43,8 @@ const Projects = () => {
                             onClick={() => setActiveCategory(category)}
                             className={`rounded-full border px-7 py-3 text-sm font-medium transition duration-300 ${
                                 activeCategory === category
-                                    ? "border-sky-500 bg-sky-500 text-white shadow-lg shadow-sky-200"
-                                    : "border-white/80 bg-white/50 text-slate-600 backdrop-blur-md hover:bg-white"
+                                    ? "bg-primary-dark border-sky-500 text-white shadow-lg shadow-sky-200"
+                                    : "hocus:bg-surface bg-surface/50 text-text-secondary border-white/80 backdrop-blur-md"
                             }`}
                         >
                             {category}
@@ -54,7 +55,7 @@ const Projects = () => {
                     {filteredProjects.map((project) => (
                         <article
                             key={project.title}
-                            className="grid overflow-hidden rounded-3xl bg-white/75 p-5 shadow-[0_8px_35px_rgba(56,146,194,0.10)] backdrop-blur-xl sm:p-7 lg:grid-cols-2 lg:p-8"
+                            className="shadow-card bg-surface/75 grid gap-6 overflow-hidden rounded-3xl p-5 backdrop-blur-xl sm:p-7 lg:grid-cols-2 lg:gap-8 lg:p-8"
                         >
                             <div className="flex flex-col justify-center space-y-5">
                                 <h2 className="text-3xl font-bold tracking-tight text-blue-950">
@@ -62,26 +63,21 @@ const Projects = () => {
                                 </h2>
                                 <div className="flex flex-wrap gap-2">
                                     {project.technologies.map((item) => (
-                                        <Tag
-                                            key={item}
-                                            bg="bg-sky-100/80"
-                                            color="text-slate-600"
-                                            border="border border-sky-100"
-                                            size="sm"
-                                        >
+                                        <Tag key={item} size="sm">
                                             {item}
                                         </Tag>
                                     ))}
                                 </div>
-                                <p className="max-w-xl text-sm leading-7 text-slate-600 sm:text-base">
+                                <p className="text-text-secondary max-w-xl text-sm leading-7 sm:text-base">
                                     {project.description}
                                 </p>
                                 {project.features && (
-                                    <div className="grid grid-cols-2 gap-3">
+                                    <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+                                        {" "}
                                         {project.features.map((feature) => (
                                             <div
                                                 key={feature}
-                                                className="flex items-center gap-2 text-sm text-slate-600"
+                                                className="text-text-secondary flex items-center gap-2 text-sm"
                                             >
                                                 <span className="text-sky-500">
                                                     ✦
@@ -94,27 +90,29 @@ const Projects = () => {
                                 <div className="flex flex-wrap gap-3">
                                     <Link
                                         href={project.primaryButton.href}
-                                        className="rounded-full bg-sky-500 px-7 py-3.5 text-sm font-semibold text-white shadow-md shadow-sky-200 transition hover:-translate-y-1 hover:bg-sky-600"
+                                        className="hocus:-translate-y-1 hocus:bg-sky-800 bg-surface-soft0 rounded-full px-7 py-3.5 text-sm font-semibold text-white shadow-md shadow-sky-200 transition"
                                     >
                                         {project.primaryButton.label} →
                                     </Link>
                                     {project.secondaryButton && (
-                                        <a
+                                        <Link
                                             href={project.secondaryButton.href}
                                             target="_blank"
                                             rel="noreferrer"
-                                            className="rounded-full border border-sky-500 px-7 py-3.5 text-sm font-semibold text-sky-700 transition hover:bg-sky-50"
+                                            className="hocus:bg-surface-soft text-primary-dark rounded-full border border-sky-500 px-7 py-3.5 text-sm font-semibold transition"
                                         >
                                             {project.secondaryButton.label}
-                                        </a>
+                                        </Link>
                                     )}
                                 </div>
                             </div>
-                            <div className="inset-5 rounded-2xl bg-gradient-to-br from-sky-200/80 via-blue-100 to-cyan-100">
-                                <img
+                            <div className="relative aspect-[4/3] overflow-hidden rounded-2xl bg-gradient-to-br from-sky-200/80 via-blue-100 to-cyan-100">
+                                <Image
                                     src={project.image}
                                     alt={project.title}
-                                    className="relative z-10 w-full rounded-2xl object-contain drop-shadow-2xl"
+                                    fill
+                                    sizes="(max-width: 1024px) 100vw, 50vw"
+                                    className="rounded-2xl object-contain drop-shadow-2xl"
                                 />
                             </div>
                         </article>
@@ -130,9 +128,9 @@ const Projects = () => {
                         <Link
                             href={item.href}
                             key={item.title}
-                            className="flex items-center gap-4 rounded-2xl border border-sky-100 bg-white/75 p-4 transition hover:-translate-y-1 hover:border-sky-300 hover:bg-white"
+                            className="hocus:-translate-y-1 hocus:border-sky-300 hocus:bg-surface border-border bg-surface/75 flex items-center gap-4 rounded-2xl border p-4 transition"
                         >
-                            <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-sky-100 text-xl text-sky-600">
+                            <span className="bg-primary-soft flex h-12 w-12 shrink-0 items-center justify-center rounded-full text-xl text-sky-600">
                                 {item.icon}
                             </span>
 
@@ -142,6 +140,7 @@ const Projects = () => {
                         </Link>
                     ))}
                 </div>
+                <Quote text={intro.quote} />
             </div>
         </>
     );

@@ -1,21 +1,19 @@
 import { leadershipData } from "@/lib/data";
-import type { LeadershipData } from "@/types/types";
-import { useState } from "react";
-import DynamicIcon from "../common/DynamicIcon";
+import InfoCard from "../common/InfoCard";
 import PageBackground from "../common/PageBackground";
 import PageHeader from "../common/PageHeader";
 import Quote from "../common/Quote";
-import InfoCard from "../common/InfoCard";
 
 const LeadershipPage = () => {
-    const [{ intro, skills }] = useState<LeadershipData>(leadershipData);
+    const { intro, skills } = leadershipData;
     return (
         <>
-            <PageBackground src={intro.illustration} />
-            <div className="page-container mx-auto max-w-7xl space-y-5 px-5 pt-10 sm:px-8 sm:pt-14 lg:px-10">
+            <PageBackground src={intro.illustration} priority />
+            <div className="page-container">
                 <PageHeader
                     title={intro.title}
                     description={intro.description}
+                    subtitle={intro.subtitle}
                 />
 
                 <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
@@ -23,7 +21,7 @@ const LeadershipPage = () => {
                         <InfoCard key={skill.title} details={skill} />
                     ))}
                 </div>
-                <Quote text={intro.quote} position="relative" />
+                <Quote text={intro.quote} />
             </div>
         </>
     );

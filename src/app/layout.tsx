@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 
 const RootLayout = ({ children }: Readonly<{ children: React.ReactNode }>) => {
     return (
-        <html lang="en" suppressHydrationWarning>
+        <html lang="en">
             <body>{children}</body>
         </html>
     );

@@ -1,7 +1,5 @@
 import { experienceData } from "@/lib/data";
-import type { ExperienceData } from "@/types/types";
 import Image from "next/image";
-import { useState } from "react";
 import InfoCard from "../common/InfoCard";
 import PageBackground from "../common/PageBackground";
 import PageHeader from "../common/PageHeader";
@@ -9,24 +7,23 @@ import Quote from "../common/Quote";
 import SectionHeader from "../common/SectionHeader";
 
 export default function ExperiencePage() {
-    const [{ intro, experiences, achievements }] =
-        useState<ExperienceData>(experienceData);
+    const { intro, experiences, achievements } = experienceData;
     return (
         <>
-            <PageBackground src={intro.illustration} />
-            <div className="page-container mx-auto max-w-7xl space-y-5 px-5 pt-10 sm:px-8 sm:pt-14 lg:px-10">
+            <PageBackground src={intro.illustration} priority />
+            <div className="page-container">
                 <PageHeader title={intro.title} subtitle={intro.subtitle} />
                 {experiences.map((item) => (
                     <article
-                        className="rounded-2xl border border-sky-100 bg-white/90 p-4 shadow-[0_4px_18px_rgba(30,64,100,0.06)] transition-shadow hover:shadow-md sm:p-5"
+                        className="shadow-card border-border bg-surface/90 rounded-2xl border p-4 transition-shadow hover:shadow-md sm:p-5"
                         key={item.company}
                     >
                         <div className="flex items-start justify-between gap-4">
                             <div className="min-w-0">
-                                <h2 className="text-base font-bold text-slate-800 sm:text-lg">
+                                <h2 className="text-text-primary text-base font-bold sm:text-lg">
                                     {item.company}
                                 </h2>
-                                <p className="mt-0.5 text-sm font-medium text-slate-600">
+                                <p className="text-text-secondary mt-0.5 text-sm font-medium">
                                     {item.role}
                                 </p>
                             </div>
@@ -40,7 +37,7 @@ export default function ExperiencePage() {
                                 />
                             </div>
                         </div>
-                        <div className="mt-3 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-slate-500">
+                        <div className="text-text-muted mt-3 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm">
                             <span className="flex items-center gap-1.5">
                                 <span className="text-sky-500">●</span>
                                 {item.location}
@@ -55,7 +52,7 @@ export default function ExperiencePage() {
                                 (responsibility, index) => (
                                     <li
                                         key={`${item.company}-${index}`}
-                                        className="flex items-start gap-2 text-xs leading-5 text-slate-600 sm:text-sm"
+                                        className="text-text-secondary flex items-start gap-2 text-sm leading-6"
                                     >
                                         <span className="mt-1.5 h-1 w-1 shrink-0 rounded-full bg-sky-400" />
                                         <span>{responsibility}</span>
@@ -71,7 +68,7 @@ export default function ExperiencePage() {
                         <InfoCard key={item.title} details={item} />
                     ))}
                 </div>
-                <Quote text={intro.quote} position="relative" />
+                <Quote text={intro.quote} />
             </div>
         </>
     );

@@ -6,7 +6,7 @@ interface BackgroundBlurProps {
 
 const BackgroundBlur = ({ children }: BackgroundBlurProps) => {
     return (
-        <div className="z-10 w-full space-y-5 rounded-xl border-1 border-white bg-white/50 p-5 shadow-md shadow-white backdrop-blur-md">
+        <div className="shadow-soft bg-surface/50 w-full space-y-5 rounded-xl border-1 border-white p-5 backdrop-blur-md">
             {children}
         </div>
     );

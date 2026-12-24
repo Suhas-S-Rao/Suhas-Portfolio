@@ -1,14 +1,12 @@
-"use client";
-
 import Header from "@/components/common/Header";
-import Hero from "@/components/page/Hero";
 import About from "@/components/page/About";
+import ContactPage from "@/components/page/Contact";
 import ExperiencePage from "@/components/page/Experience";
-import ProjectsPage from "@/components/page/Project";
+import Hero from "@/components/page/Hero";
 import LeadershipPage from "@/components/page/Leadership";
 import ProductPage from "@/components/page/Product";
+import ProjectsPage from "@/components/page/Project";
 import SkillsPage from "@/components/page/Skills";
-import ContactPage from "@/components/page/Contact";
 
 const App = () => {
     return (
@@ -19,7 +17,7 @@ const App = () => {
                 <section
                     data-section
                     id="hero"
-                    className="relative isolate min-h-[calc(100dvh-68px)]"
+                    className="relative isolate min-h-[calc(100dvh-var(--header-height))]"
                 >
                     <Hero />
                 </section>
@@ -27,7 +25,7 @@ const App = () => {
                 <section
                     data-section
                     id="about"
-                    className="relative isolate min-h-[calc(100dvh-68px)]"
+                    className="relative isolate min-h-[calc(100dvh-var(--header-height))]"
                 >
                     <About />
                 </section>
@@ -35,7 +33,7 @@ const App = () => {
                 <section
                     data-section
                     id="experience"
-                    className="relative isolate min-h-[calc(100dvh-68px)]"
+                    className="relative isolate min-h-[calc(100dvh-var(--header-height))]"
                 >
                     <ExperiencePage />
                 </section>
@@ -43,7 +41,7 @@ const App = () => {
                 <section
                     data-section
                     id="projects"
-                    className="relative isolate min-h-[calc(100dvh-68px)]"
+                    className="relative isolate min-h-[calc(100dvh-var(--header-height))]"
                 >
                     <ProjectsPage />
                 </section>
@@ -51,7 +49,7 @@ const App = () => {
                 <section
                     data-section
                     id="leadership"
-                    className="relative isolate min-h-[calc(100dvh-68px)]"
+                    className="relative isolate min-h-[calc(100dvh-var(--header-height))]"
                 >
                     <LeadershipPage />
                 </section>
@@ -59,7 +57,7 @@ const App = () => {
                 <section
                     data-section
                     id="product"
-                    className="relative isolate min-h-[calc(100dvh-68px)]"
+                    className="relative isolate min-h-[calc(100dvh-var(--header-height))]"
                 >
                     <ProductPage />
                 </section>
@@ -67,7 +65,7 @@ const App = () => {
                 <section
                     data-section
                     id="skills"
-                    className="relative isolate min-h-[calc(100dvh-68px)]"
+                    className="relative isolate min-h-[calc(100dvh-var(--header-height))]"
                 >
                     <SkillsPage />
                 </section>
@@ -75,7 +73,7 @@ const App = () => {
                 <section
                     data-section
                     id="contact"
-                    className="relative isolate min-h-[calc(100dvh-68px)]"
+                    className="relative isolate min-h-[calc(100dvh-var(--header-height))]"
                 >
                     <ContactPage />
                 </section>

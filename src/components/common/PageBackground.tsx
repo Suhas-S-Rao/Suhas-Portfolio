@@ -2,9 +2,10 @@ import Image from "next/image";
 
 interface PageBackgroundProps {
     src?: string;
+    priority?: boolean;
 }
 
-const PageBackground = ({ src }: PageBackgroundProps) => {
+const PageBackground = ({ src, priority = false }: PageBackgroundProps) => {
     if (!src) {
         return null;
     }
@@ -15,7 +16,8 @@ const PageBackground = ({ src }: PageBackgroundProps) => {
             fill
             sizes="100vw"
             className="-z-10 object-cover object-center opacity-80"
-            loading="eager"
+            loading={priority ? "eager" : "lazy"}
+            fetchPriority={priority ? "high" : "auto"}
         />
     );
 };
