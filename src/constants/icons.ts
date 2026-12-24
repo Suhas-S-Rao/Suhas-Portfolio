@@ -34,7 +34,7 @@ import {
     Users,
     Workflow,
 } from "lucide-react";
-
+import { Github, Linkedin, Twitter } from "lucide-brands";
 export const ICONS = {
     "briefcase-business": BriefcaseBusiness,
     users: Users,
@@ -69,6 +69,9 @@ export const ICONS = {
     "building-2": Building2,
     house: House,
     "panel-top": PanelTop,
+    github: Github,
+    linkedin: Linkedin,
+    twitter: Twitter,
 } satisfies Record<string, LucideIcon>;
 
 export type IconKey = keyof typeof ICONS;

@@ -17,17 +17,6 @@ import {
     skillsSchema,
 } from "@/types/schemas";
 
-import type {
-    AboutData,
-    ContactData,
-    ExperienceData,
-    HomeData,
-    LeadershipData,
-    ProductData,
-    ProjectsData,
-    SkillsData,
-} from "@/types/types";
-
 export const homeData = homeSchema.parse(home);
 export const aboutData = aboutSchema.parse(about);
 export const experienceData = experienceSchema.parse(experience);
