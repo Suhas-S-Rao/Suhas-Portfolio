@@ -2,7 +2,8 @@
     "intro": {
         "title": "From Ideas to Impact",
         "subtitle": "Bridging business needs, technology and people.",
-        "illustration": "/images/illustrations/product.jpg"
+        "illustration": "/images/illustrations/product.jpg",
+        "quote": "Great products solve real problems and create lasting value."
     },
     "steps": [
         {
@@ -71,6 +72,5 @@
             "icon": "panel-top",
             "href": "/projects/academic-profile"
         }
-    ],
-    "quote": "Great products solve real problems and create lasting value."
+    ]
 }

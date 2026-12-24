@@ -10,7 +10,7 @@ type QuoteBackground =
     | "black-transparent";
 
 interface QuoteProps {
-    text: string;
+    text?: string;
     background?: QuoteBackground;
     top?: number | string;
     right?: number | string;
@@ -44,6 +44,10 @@ const Quote = ({
     position = "absolute",
 }: QuoteProps) => {
     const isDark = background === "black-transparent";
+
+    if (!text) {
+        return;
+    }
 
     return (
         <div

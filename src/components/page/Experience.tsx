@@ -71,9 +71,7 @@ export default function ExperiencePage() {
                         <InfoCard key={item.title} details={item} />
                     ))}
                 </div>
-                {intro.quote && (
-                    <Quote text={intro.quote} position="relative" />
-                )}
+                <Quote text={intro.quote} position="relative" />
             </div>
         </>
     );

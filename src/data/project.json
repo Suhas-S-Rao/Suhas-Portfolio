@@ -22,22 +22,10 @@
                 "href": "https://github.com/your-username/deyaka"
             },
             "features": [
-                {
-                    "label": "Client Management",
-                    "icon": "users"
-                },
-                {
-                    "label": "Billing & Invoices",
-                    "icon": "file-text"
-                },
-                {
-                    "label": "Reports & Analytics",
-                    "icon": "chart-no-axes-combined"
-                },
-                {
-                    "label": "Offline & Private",
-                    "icon": "shield-check"
-                }
+                "Client Management",
+                "Billing & Invoices",
+                "Reports & Analytics",
+                "Offline & Private"
             ]
         },
         {

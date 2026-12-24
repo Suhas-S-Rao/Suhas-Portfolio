@@ -24,7 +24,7 @@ const Hero = () => {
                     <p className="text-xl leading-[1.2] font-bold tracking-wide text-slate-600">
                         {hero.subtitle}
                     </p>
-                    <p className="w-full text-sm base leading-7 font-medium text-slate-900 md:text-base">
+                    <p className="base w-full text-sm leading-7 font-medium text-slate-900 md:text-base">
                         {hero.description}
                     </p>
                     <div className="flex w-full flex-wrap items-center gap-3">

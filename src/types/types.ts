@@ -5,53 +5,40 @@ export interface Intro {
     title: string;
     subtitle?: string;
     description?: string;
-    resume?: string;
-    illustration: string;
+    illustration?: string;
     caption?: string;
     quote?: string;
+}
+
+export interface InfoCard {
+    title: string;
+    description: string;
+    icon: IconKey;
+}
+
+export interface Button {
+    label: string;
+    href: string;
 }
 
 // -----------------------------------------------------------------------------
 // Home
 // -----------------------------------------------------------------------------
 
-export interface HomeButton {
-    label: string;
-    href: string;
-}
-
 export interface HomeHero extends Omit<Intro, "title"> {
     heading: string[];
-    primaryButton: HomeButton;
-    secondaryButton: HomeButton;
-}
-
-export interface Statistic {
-    value: string;
-    label: string;
-}
-
-export interface Role {
-    title: string;
-    description: string;
-    icon: IconKey;
+    primaryButton: Button;
+    secondaryButton: Button;
 }
 
 export interface HomeData {
     hero: HomeHero;
-    statistics: Statistic[];
-    roles: Role[];
+    roles: InfoCard[];
 }
 
 // -----------------------------------------------------------------------------
 // About
 // -----------------------------------------------------------------------------
-
-export interface AboutHighlight {
-    title: string;
-    description: string;
-    icon: IconKey;
-}
 
 export interface JourneyItem {
     period: string;
@@ -67,8 +54,8 @@ export interface EducationItem {
 }
 
 export interface AboutData {
-    intro: Intro;
-    highlights: AboutHighlight[];
+    intro: Intro & { resume: string };
+    highlights: InfoCard[];
     journey: JourneyItem[];
     education: EducationItem[];
 }
@@ -86,44 +73,24 @@ export interface ExperienceItem {
     responsibilities: string[];
 }
 
-export interface Achievement {
-    title: string;
-    description: string;
-    icon: IconKey;
-}
-
 export interface ExperienceData {
     intro: Intro;
     experiences: ExperienceItem[];
-    achievements: Achievement[];
-    illustration: string;
+    achievements: InfoCard[];
 }
 
 // -----------------------------------------------------------------------------
 // Leadership
 // -----------------------------------------------------------------------------
 
-/** A detailed leadership capability shown with a description and icon. */
-export interface LeadershipCapability {
-    title: string;
-    description: string;
-    icon: IconKey;
-}
-
 export interface LeadershipData {
     intro: Intro;
-    skills: LeadershipCapability[];
+    skills: InfoCard[];
 }
 
 // -----------------------------------------------------------------------------
 // Product
 // -----------------------------------------------------------------------------
-
-export interface ProductStep {
-    title: string;
-    description: string;
-    icon: IconKey;
-}
 
 export interface ProductStage {
     label: string;
@@ -140,7 +107,7 @@ export interface ProductContribution {
 
 export interface ProductData {
     intro: Intro;
-    steps: ProductStep[];
+    steps: InfoCard[];
     stages: ProductStage[];
     contributions: ProductContribution[];
 }
@@ -149,17 +116,7 @@ export interface ProductData {
 // Projects
 // -----------------------------------------------------------------------------
 
-export type ProjectCategory = "All" | "Desktop" | "Web" | "Others";
-
-export interface ProjectButton {
-    label: string;
-    href: string;
-}
-
-export interface ProjectFeature {
-    label: string;
-    icon: IconKey;
-}
+export type ProjectCategory = "Desktop" | "Web" | "Others";
 
 export interface Project {
     title: string;
@@ -167,17 +124,13 @@ export interface Project {
     description: string;
     technologies: string[];
     image: string;
-    primaryButton: ProjectButton;
-    secondaryButton?: ProjectButton;
-    features?: ProjectFeature[];
+    primaryButton: Button;
+    secondaryButton?: Button;
+    features?: string[];
 }
 
 export interface ProjectsData {
-    intro: {
-        title: string;
-        subtitle: string;
-        illustration: string;
-    };
+    intro: Intro;
     categories: ProjectCategory[];
     projects: Project[];
 }
@@ -204,7 +157,6 @@ export interface SkillsData {
         title: string;
         skills: LeadershipSkillItem[];
     };
-    background: string;
 }
 
 // -----------------------------------------------------------------------------
@@ -214,7 +166,6 @@ export interface SkillsData {
 export interface ContactDetail {
     title: string;
     value: string;
-    note: string;
     icon: IconKey;
 }
 

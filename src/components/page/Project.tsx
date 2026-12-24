@@ -20,8 +20,9 @@ const Projects = () => {
     const [{ intro, categories, projects }] =
         useState<ProjectsData>(projectData);
 
-    const [activeCategory, setActiveCategory] =
-        useState<ProjectCategory>("All");
+    const [activeCategory, setActiveCategory] = useState<
+        ProjectCategory | "All"
+    >("All");
 
     const filteredProjects =
         activeCategory === "All"
@@ -79,13 +80,13 @@ const Projects = () => {
                                     <div className="grid grid-cols-2 gap-3">
                                         {project.features.map((feature) => (
                                             <div
-                                                key={feature.label}
+                                                key={feature}
                                                 className="flex items-center gap-2 text-sm text-slate-600"
                                             >
                                                 <span className="text-sky-500">
                                                     ✦
                                                 </span>
-                                                {feature.label}
+                                                {feature}
                                             </div>
                                         ))}
                                     </div>

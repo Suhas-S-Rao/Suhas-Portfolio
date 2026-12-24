@@ -23,9 +23,7 @@ const LeadershipPage = () => {
                         <InfoCard key={skill.title} details={skill} />
                     ))}
                 </div>
-                {intro.quote && (
-                    <Quote text={intro.quote} position="relative" />
-                )}
+                <Quote text={intro.quote} position="relative" />
             </div>
         </>
     );

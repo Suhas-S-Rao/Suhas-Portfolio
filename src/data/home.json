@@ -5,7 +5,7 @@
         "description": "I build scalable software, lead high-performing teams, and drive product success through technology, collaboration and a mindset of continuous learning.",
         "primaryButton": {
             "label": "Explore My Journey",
-            "href": "/experience"
+            "href": "/#experience"
         },
         "secondaryButton": {
             "label": "Download Resume",

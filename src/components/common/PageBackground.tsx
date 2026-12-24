@@ -1,10 +1,13 @@
 import Image from "next/image";
 
 interface PageBackgroundProps {
-    src: string;
+    src?: string;
 }
 
 const PageBackground = ({ src }: PageBackgroundProps) => {
+    if (!src) {
+        return;
+    }
     return (
         <Image
             src={src}

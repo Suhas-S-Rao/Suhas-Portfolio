@@ -65,13 +65,11 @@ export default function About() {
                             </div>
                         </div>
                     </BackgroundBlur>
-                    {intro.quote && (
-                        <Quote
-                            text={intro.quote}
-                            background="white-transparent"
-                            position="relative"
-                        />
-                    )}
+                    <Quote
+                        text={intro.quote}
+                        background="white-transparent"
+                        position="relative"
+                    />
                 </div>
                 <SectionHeader title="Education" />
                 <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4">

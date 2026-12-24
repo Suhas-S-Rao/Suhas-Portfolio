@@ -36,7 +36,7 @@ const SkillsPage = () => {
                                 {category.skills.map((skill) => (
                                     <span
                                         key={skill}
-                                        className="rounded-2xl bg-sky-100 font-bold px-5 py-2.5 text-sm text-slate-900"
+                                        className="rounded-2xl bg-sky-100 px-5 py-2.5 text-sm font-bold text-slate-900"
                                     >
                                         {skill}
                                     </span>
@@ -56,9 +56,7 @@ const SkillsPage = () => {
                         </span>
                     ))}
                 </div>
-                {intro.quote && (
-                    <Quote text={intro.quote} position="relative" />
-                )}
+                <Quote text={intro.quote} position="relative" />
             </div>
         </>
     );
