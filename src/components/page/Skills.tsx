@@ -1,16 +1,17 @@
 import { skillsData } from "@/lib/data";
-import DynamicIcon from "../common/DynamicIcon";
-import PageBackground from "../common/PageBackground";
-import PageHeader from "../common/PageHeader";
-import Quote from "../common/Quote";
-import SectionHeader from "../common/SectionHeader";
+import DynamicIcon from "@/components/common/DynamicIcon";
+import PageBackground from "@/components/common/PageBackground";
+import PageHeader from "@/components/common/PageHeader";
+import Quote from "@/components/common/Quote";
+import SectionHeader from "@/components/common/SectionHeader";
+import PageContainer from "@/components/common/PageContainer";
 
 const SkillsPage = () => {
     const { intro, categories, skills } = skillsData;
     return (
         <>
             <PageBackground src={intro.illustration} />
-            <div className="page-container flex flex-col gap-5">
+            <PageContainer className="flex flex-col gap-5">
                 <PageHeader title={intro.title} subtitle={intro.subtitle} />
                 <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
                     {categories.map((category) => (
@@ -54,7 +55,7 @@ const SkillsPage = () => {
                     ))}
                 </div>
                 <Quote text={intro.quote} />
-            </div>
+            </PageContainer>
         </>
     );
 };

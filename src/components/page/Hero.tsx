@@ -1,7 +1,8 @@
 import { homeData } from "@/lib/data";
-import BackgroundBlur from "../common/BackgroundBlur";
-import DynamicIcon from "../common/DynamicIcon";
-import PageBackground from "../common/PageBackground";
+import BackgroundBlur from "@/components/common/BackgroundBlur";
+import DynamicIcon from "@/components/common/DynamicIcon";
+import PageBackground from "@/components/common/PageBackground";
+import { ASSETS } from "@/constants/assets";
 
 const HeroPage = () => {
     const { hero, roles } = homeData;
@@ -10,7 +11,6 @@ const HeroPage = () => {
         <>
             <PageBackground src={hero.illustration} priority />
             <div className="m-0 flex h-full max-w-2xl flex-col gap-10 p-10 sm:mx-auto sm:items-center sm:px-8 sm:pt-14 lg:mx-[clamp(2rem,7vw,6.25rem)] lg:items-start lg:gap-4 lg:px-10">
-                {" "}
                 <BackgroundBlur>
                     <h1 className="text-text-primary text-3xl leading-[1.2] font-bold sm:text-4xl lg:text-5xl">
                         {hero.heading.map((line, index) => (
@@ -35,7 +35,7 @@ const HeroPage = () => {
                         </a>
 
                         <a
-                            href={hero.secondaryButton.href}
+                            href={ASSETS.RESUME}
                             download
                             className="hocus:border-sky-400 hocus:text-sky-600 bg-surface inline-flex items-center gap-2 rounded-full border border-sky-200 px-5 py-3 text-sm font-semibold text-slate-700 transition"
                         >

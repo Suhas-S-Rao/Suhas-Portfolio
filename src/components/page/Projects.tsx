@@ -5,14 +5,15 @@ import type { ProjectCategory } from "@/types/types";
 import Image from "next/image";
 import Link from "next/link";
 import { useState } from "react";
-import DynamicIcon from "../common/DynamicIcon";
-import PageBackground from "../common/PageBackground";
-import PageHeader from "../common/PageHeader";
-import Quote from "../common/Quote";
-import SectionHeader from "../common/SectionHeader";
-import Tag from "../common/Tags";
+import DynamicIcon from "@/components/common/DynamicIcon";
+import PageBackground from "@/components/common/PageBackground";
+import PageHeader from "@/components/common/PageHeader";
+import Quote from "@/components/common/Quote";
+import SectionHeader from "@/components/common/SectionHeader";
+import Tag from "@/components/common/Tag";
+import PageContainer from "@/components/common/PageContainer";
 
-const ProjectPage = () => {
+const ProjectsPage = () => {
     const { intro, categories, projects, otherProjects } = projectData;
 
     const [activeCategory, setActiveCategory] = useState<
@@ -27,7 +28,7 @@ const ProjectPage = () => {
     return (
         <>
             <PageBackground src={intro.illustration} />
-            <div className="page-container flex flex-col gap-5">
+            <PageContainer className="flex flex-col gap-5">
                 <PageHeader title={intro.title} subtitle={intro.subtitle} />
                 <div className="flex flex-wrap gap-2">
                     {(["All", ...categories] as const).map((category) => (
@@ -173,9 +174,9 @@ const ProjectPage = () => {
                     ))}
                 </div>
                 <Quote text={intro.quote} />
-            </div>
+            </PageContainer>
         </>
     );
 };
 
-export default ProjectPage;
+export default ProjectsPage;

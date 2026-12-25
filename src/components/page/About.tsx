@@ -1,25 +1,27 @@
 import { aboutData } from "@/lib/data";
-import BackgroundBlur from "../common/BackgroundBlur";
-import DynamicIcon from "../common/DynamicIcon";
-import InfoCard from "../common/InfoCard";
-import PageBackground from "../common/PageBackground";
-import PageHeader from "../common/PageHeader";
-import Quote from "../common/Quote";
-import SectionHeader from "../common/SectionHeader";
+import BackgroundBlur from "@/components/common/BackgroundBlur";
+import DynamicIcon from "@/components/common/DynamicIcon";
+import InfoCard from "@/components/common/InfoCard";
+import PageBackground from "@/components/common/PageBackground";
+import PageHeader from "@/components/common/PageHeader";
+import Quote from "@/components/common/Quote";
+import SectionHeader from "@/components/common/SectionHeader";
+import PageContainer from "@/components/common/PageContainer";
+import { ASSETS } from "@/constants/assets";
 
 const AboutPage = () => {
     const { intro, highlights, journey, education } = aboutData;
     return (
         <>
             <PageBackground src={intro.illustration} />
-            <div className="page-container">
+            <PageContainer>
                 <PageHeader
                     title={intro.title}
                     subtitle={intro.subtitle}
                     description={intro.description}
                     button={{
                         label: "Download Resume",
-                        href: intro.resume,
+                        href: ASSETS.RESUME,
                         download: true,
                         icon: "download",
                     }}
@@ -70,8 +72,8 @@ const AboutPage = () => {
                         <InfoCard key={item.title} details={item} />
                     ))}
                 </div>
-            </div>
+            </PageContainer>
         </>
     );
-}
+};
 export default AboutPage;

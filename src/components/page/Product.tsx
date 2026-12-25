@@ -1,18 +1,19 @@
 import { productData } from "@/lib/data";
 import Link from "next/link";
-import BackgroundBlur from "../common/BackgroundBlur";
-import DynamicIcon from "../common/DynamicIcon";
-import PageBackground from "../common/PageBackground";
-import PageHeader from "../common/PageHeader";
-import Quote from "../common/Quote";
-import SectionHeader from "../common/SectionHeader";
+import BackgroundBlur from "@/components/common/BackgroundBlur";
+import DynamicIcon from "@/components/common/DynamicIcon";
+import PageBackground from "@/components/common/PageBackground";
+import PageHeader from "@/components/common/PageHeader";
+import Quote from "@/components/common/Quote";
+import SectionHeader from "@/components/common/SectionHeader";
+import PageContainer from "@/components/common/PageContainer";
 
 const ProductPage = () => {
     const { intro, steps, stages, contributions } = productData;
     return (
         <>
             <PageBackground src={intro.illustration} />
-            <div className="page-container">
+            <PageContainer>
                 <PageHeader title={intro.title} subtitle={intro.subtitle} />
                 <div className="grid items-center gap-8 lg:grid-cols-2">
                     <BackgroundBlur>
@@ -102,7 +103,7 @@ const ProductPage = () => {
                     })}
                 </div>
                 <Quote text={intro.quote} background="transparent" />
-            </div>
+            </PageContainer>
         </>
     );
 };

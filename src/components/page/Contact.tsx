@@ -1,16 +1,26 @@
 "use client";
 
 import { contactData } from "@/lib/data";
-import DynamicIcon from "../common/DynamicIcon";
-import PageBackground from "../common/PageBackground";
-import PageHeader from "../common/PageHeader";
+import DynamicIcon from "@/components/common/DynamicIcon";
+import PageBackground from "@/components/common/PageBackground";
+import PageHeader from "@/components/common/PageHeader";
+import PageContainer from "@/components/common/PageContainer";
+import Button from "@/components/common/Button";
+import FormField from "@/components/common/FormField";
+
+const fieldClassName =
+    "bg-surface/50 w-full rounded-xl border border-sky-200 px-5 text-sm text-slate-700 transition outline-none placeholder:text-slate-400 focus:border-sky-400 focus:ring-2 focus:ring-sky-100";
+
+const inputClassName = `${fieldClassName} h-14`;
+
+const textareaClassName = `${fieldClassName} resize-y py-4`;
 
 const ContactPage = () => {
     const { intro, details, socials, form, closingMessage } = contactData;
     return (
         <>
             <PageBackground src={intro.illustration} />
-            <div className="page-container">
+            <PageContainer>
                 <PageHeader
                     title={intro.title}
                     description={intro.description}
@@ -75,48 +85,50 @@ const ContactPage = () => {
                         className="border-border bg-surface/75 flex flex-col gap-4 rounded-2xl border p-6 shadow-sm backdrop-blur-md sm:p-8"
                         onSubmit={(event) => event.preventDefault()}
                     >
-                        <input
+                        <FormField
                             type="text"
                             name="name"
                             maxLength={50}
                             required
                             placeholder={form.namePlaceholder}
-                            className="bg-surface/50 h-14 w-full rounded-xl border border-sky-200 px-5 text-sm text-slate-700 transition outline-none placeholder:text-slate-400 focus:border-sky-400 focus:ring-2 focus:ring-sky-100"
+                            aria-label={form.namePlaceholder}
                         />
 
-                        <input
+                        <FormField
                             type="email"
                             name="email"
                             maxLength={254}
                             required
                             placeholder={form.emailPlaceholder}
-                            className="bg-surface/50 h-14 w-full rounded-xl border border-sky-200 px-5 text-sm text-slate-700 transition outline-none placeholder:text-slate-400 focus:border-sky-400 focus:ring-2 focus:ring-sky-100"
+                            aria-label={form.emailPlaceholder}
                         />
 
-                        <input
+                        <FormField
                             type="text"
                             name="subject"
                             maxLength={100}
                             placeholder={form.subjectPlaceholder}
-                            className="bg-surface/50 h-14 w-full rounded-xl border border-sky-200 px-5 text-sm text-slate-700 transition outline-none placeholder:text-slate-400 focus:border-sky-400 focus:ring-2 focus:ring-sky-100"
+                            aria-label={form.subjectPlaceholder}
                         />
 
-                        <textarea
+                        <FormField
+                            multiline
                             name="message"
                             required
                             rows={5}
                             maxLength={1000}
                             placeholder={form.messagePlaceholder}
-                            className="bg-surface/50 w-full resize-y rounded-xl border border-sky-200 px-5 py-4 text-sm text-slate-700 transition outline-none placeholder:text-slate-400 focus:border-sky-400 focus:ring-2 focus:ring-sky-100"
+                            aria-label={form.messagePlaceholder}
                         />
 
-                        <button
+                        <Button
                             type="submit"
-                            className="hocus:bg-sky-800 bg-surface-soft flex h-14 items-center justify-center gap-3 rounded-xl px-6 text-sm font-semibold text-white shadow-md shadow-sky-200 transition"
+                            variant="primary"
+                            className="h-14 gap-3 rounded-xl px-6"
                         >
                             {form.buttonLabel}
                             <DynamicIcon name="send" size={20} />
-                        </button>
+                        </Button>
                     </form>
                 </div>
 
@@ -125,7 +137,7 @@ const ContactPage = () => {
                         {closingMessage}
                     </p>
                 </div>
-            </div>
+            </PageContainer>
         </>
     );
 };

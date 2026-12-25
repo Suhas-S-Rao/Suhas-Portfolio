@@ -1,15 +1,16 @@
 import { leadershipData } from "@/lib/data";
-import InfoCard from "../common/InfoCard";
-import PageBackground from "../common/PageBackground";
-import PageHeader from "../common/PageHeader";
-import Quote from "../common/Quote";
+import InfoCard from "@/components/common/InfoCard";
+import PageBackground from "@/components/common/PageBackground";
+import PageHeader from "@/components/common/PageHeader";
+import Quote from "@/components/common/Quote";
+import PageContainer from "@/components/common/PageContainer";
 
 const LeadershipPage = () => {
     const { intro, skills } = leadershipData;
     return (
         <>
             <PageBackground src={intro.illustration} />
-            <div className="page-container">
+            <PageContainer>
                 <PageHeader
                     title={intro.title}
                     description={intro.description}
@@ -22,7 +23,7 @@ const LeadershipPage = () => {
                     ))}
                 </div>
                 <Quote text={intro.quote} />
-            </div>
+            </PageContainer>
         </>
     );
 };

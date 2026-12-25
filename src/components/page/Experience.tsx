@@ -1,17 +1,18 @@
 import { experienceData } from "@/lib/data";
 import Image from "next/image";
-import InfoCard from "../common/InfoCard";
-import PageBackground from "../common/PageBackground";
-import PageHeader from "../common/PageHeader";
-import Quote from "../common/Quote";
-import SectionHeader from "../common/SectionHeader";
+import InfoCard from "@/components/common/InfoCard";
+import PageBackground from "@/components/common/PageBackground";
+import PageHeader from "@/components/common/PageHeader";
+import Quote from "@/components/common/Quote";
+import SectionHeader from "@/components/common/SectionHeader";
+import PageContainer from "@/components/common/PageContainer";
 
 const ExperiencePage = () => {
     const { intro, experiences, achievements } = experienceData;
     return (
         <>
             <PageBackground src={intro.illustration} />
-            <div className="page-container">
+            <PageContainer>
                 <PageHeader title={intro.title} subtitle={intro.subtitle} />
                 {experiences.map((item) => (
                     <article
@@ -69,8 +70,8 @@ const ExperiencePage = () => {
                     ))}
                 </div>
                 <Quote text={intro.quote} />
-            </div>
+            </PageContainer>
         </>
     );
-}
+};
 export default ExperiencePage;

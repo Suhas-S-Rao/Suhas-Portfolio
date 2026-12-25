@@ -53,7 +53,7 @@ export interface EducationItem {
 }
 
 export interface AboutData {
-    intro: Intro & { resume: string };
+    intro: Intro;
     highlights: InfoCard[];
     journey: JourneyItem[];
     education: EducationItem[];

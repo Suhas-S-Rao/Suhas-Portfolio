@@ -72,9 +72,7 @@ export const educationItemSchema = z.object({
 });
 
 export const aboutSchema = z.object({
-    intro: introSchema.extend({
-        resume: z.string(),
-    }),
+    intro: introSchema,
     highlights: z.array(infoCardSchema),
     journey: z.array(journeyItemSchema),
     education: z.array(educationItemSchema),
