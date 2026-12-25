@@ -1,8 +1,6 @@
 @import "tailwindcss";
 
-/* ========================================
-   DESIGN TOKENS
-======================================== */
+/* DESIGN TOKENS */
 
 :root {
     /* Background */
@@ -38,9 +36,7 @@
     --header-height: 68px;
 }
 
-/* ========================================
-   TAILWIND THEME
-======================================== */
+/* TAILWIND THEME */
 
 @theme inline {
     --color-background: var(--background);
@@ -68,9 +64,7 @@
     --shadow-card: 0 4px 18px rgba(30, 64, 100, 0.08);
 }
 
-/* ========================================
-   BASE STYLES
-======================================== */
+/* BASE STYLES */
 
 * {
     box-sizing: border-box;
@@ -103,9 +97,7 @@ button:disabled {
     cursor: not-allowed;
 }
 
-/* ========================================
-   REUSABLE LAYOUT
-======================================== */
+/* REUSABLE LAYOUT */
 
 .page-container {
     width: 100%;
@@ -123,9 +115,7 @@ button:disabled {
     padding-block: 64px;
 }
 
-/* ========================================
-   RESPONSIVE
-======================================== */
+/* RESPONSIVE */
 
 @media (max-width: 768px) {
     .section-spacing {
@@ -139,9 +129,7 @@ button:disabled {
     }
 }
 
-/* ========================================
-   SCROLL BAR
-======================================== */
+/* SCROLL BAR */
 
 main {
     scrollbar-width: thin;

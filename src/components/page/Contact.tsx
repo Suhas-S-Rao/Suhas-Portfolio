@@ -8,13 +8,6 @@ import PageContainer from "@/components/common/PageContainer";
 import Button from "@/components/common/Button";
 import FormField from "@/components/common/FormField";
 
-const fieldClassName =
-    "bg-surface/50 w-full rounded-xl border border-sky-200 px-5 text-sm text-slate-700 transition outline-none placeholder:text-slate-400 focus:border-sky-400 focus:ring-2 focus:ring-sky-100";
-
-const inputClassName = `${fieldClassName} h-14`;
-
-const textareaClassName = `${fieldClassName} resize-y py-4`;
-
 const ContactPage = () => {
     const { intro, details, socials, form, closingMessage } = contactData;
     return (

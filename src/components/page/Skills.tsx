@@ -34,7 +34,7 @@ const SkillsPage = () => {
                                 {category.skills.map((skill) => (
                                     <span
                                         key={skill}
-                                        className="bg-primary-soft rounded-2xl px-5 py-2.5 text-sm font-bold text-slate-900"
+                                        className="border-border bg-surface/85 text-primary-dark rounded-full border px-8 py-3 text-sm font-medium"
                                     >
                                         {skill}
                                     </span>
