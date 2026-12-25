@@ -19,7 +19,8 @@
         ],
         "paths": {
             "@/*": ["./src/*"]
-        }
+        },
+        "allowJs": true
     },
     "include": [
         "next-env.d.ts",
@@ -28,6 +29,6 @@
         ".next/types/**/*.ts",
         ".next/dev/types/**/*.ts",
         "**/*.mts"
-    ],
+, "jest.config.mjs"    ],
     "exclude": ["node_modules"]
 }
