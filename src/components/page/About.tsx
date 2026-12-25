@@ -7,7 +7,7 @@ import PageHeader from "../common/PageHeader";
 import Quote from "../common/Quote";
 import SectionHeader from "../common/SectionHeader";
 
-export default function About() {
+const AboutPage = () => {
     const { intro, highlights, journey, education } = aboutData;
     return (
         <>
@@ -74,3 +74,4 @@ export default function About() {
         </>
     );
 }
+export default AboutPage;

@@ -6,7 +6,7 @@ import PageHeader from "../common/PageHeader";
 import Quote from "../common/Quote";
 import SectionHeader from "../common/SectionHeader";
 
-export default function ExperiencePage() {
+const ExperiencePage = () => {
     const { intro, experiences, achievements } = experienceData;
     return (
         <>
@@ -73,3 +73,4 @@ export default function ExperiencePage() {
         </>
     );
 }
+export default ExperiencePage;

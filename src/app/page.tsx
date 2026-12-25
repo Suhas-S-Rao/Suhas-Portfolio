@@ -1,9 +1,9 @@
 import Footer from "@/components/common/Footer";
 import Header from "@/components/common/Header";
-import About from "@/components/page/About";
+import AboutPage from "@/components/page/About";
 import ContactPage from "@/components/page/Contact";
 import ExperiencePage from "@/components/page/Experience";
-import Hero from "@/components/page/Hero";
+import HeroPage from "@/components/page/Hero";
 import LeadershipPage from "@/components/page/Leadership";
 import ProductPage from "@/components/page/Product";
 import ProjectsPage from "@/components/page/Project";
@@ -20,7 +20,7 @@ const App = () => {
                     id="hero"
                     className="relative isolate min-h-[calc(100dvh-var(--header-height))]"
                 >
-                    <Hero />
+                    <HeroPage />
                 </section>
 
                 <section
@@ -28,7 +28,7 @@ const App = () => {
                     id="about"
                     className="relative isolate min-h-[calc(100dvh-var(--header-height))]"
                 >
-                    <About />
+                    <AboutPage />
                 </section>
 
                 <section

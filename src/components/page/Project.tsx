@@ -12,7 +12,7 @@ import Quote from "../common/Quote";
 import SectionHeader from "../common/SectionHeader";
 import Tag from "../common/Tags";
 
-const Projects = () => {
+const ProjectPage = () => {
     const { intro, categories, projects, otherProjects } = projectData;
 
     const [activeCategory, setActiveCategory] = useState<
@@ -178,4 +178,4 @@ const Projects = () => {
     );
 };
 
-export default Projects;
+export default ProjectPage;

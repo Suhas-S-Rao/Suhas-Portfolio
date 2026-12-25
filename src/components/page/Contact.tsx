@@ -1,7 +1,6 @@
 "use client";
 
 import { contactData } from "@/lib/data";
-import Link from "next/link";
 import DynamicIcon from "../common/DynamicIcon";
 import PageBackground from "../common/PageBackground";
 import PageHeader from "../common/PageHeader";

@@ -1,10 +1,9 @@
 import { homeData } from "@/lib/data";
-import Link from "next/link";
 import BackgroundBlur from "../common/BackgroundBlur";
 import DynamicIcon from "../common/DynamicIcon";
 import PageBackground from "../common/PageBackground";
 
-const Hero = () => {
+const HeroPage = () => {
     const { hero, roles } = homeData;
 
     return (
@@ -73,4 +72,4 @@ const Hero = () => {
     );
 };
 
-export default Hero;
+export default HeroPage;
