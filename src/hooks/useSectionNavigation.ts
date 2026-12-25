@@ -30,8 +30,13 @@ export const useSectionNavigation = () => {
         const shouldScroll =
             smooth && !reduceMotion && Math.abs(main.scrollTop - top) > 1;
 
-        isProgrammaticScrolling.current = shouldScroll;
+        isProgrammaticScrolling.current = true;
 
+        if (!shouldScroll) {
+            scrollTimeout.current = setTimeout(() => {
+                isProgrammaticScrolling.current = false;
+            }, 150);
+        }
         main.scrollTo({
             top,
             behavior: shouldScroll ? "smooth" : "instant",

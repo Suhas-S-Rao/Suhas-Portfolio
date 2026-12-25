@@ -16,7 +16,7 @@ const ResumeButton = ({ variant, onClick }: ResumeButtonProps) => {
             onClick={onClick}
             className={
                 isDesktop
-                    ? "hocus:bg-sky-800 bg-surface-soft hidden shrink-0 items-center gap-2 rounded-full px-4 py-2 text-xs font-semibold text-white transition lg:flex"
+                    ? "hocus:bg-sky-800 bg-surface-soft hidden shrink-0 items-center gap-2 rounded-full px-4 py-2 text-sm font-semibold text-white transition lg:flex"
                     : "bg-surface-soft mt-2 flex items-center justify-center gap-2 rounded-full px-4 py-3 text-sm font-semibold text-white"
             }
         >

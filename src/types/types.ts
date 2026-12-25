@@ -198,3 +198,9 @@ export interface ContactData {
     form: ContactForm;
     closingMessage: string;
 }
+
+export interface NavigationItem {
+    label: string;
+    href: string;
+    id: string;
+}

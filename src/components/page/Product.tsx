@@ -30,7 +30,7 @@ const ProductPage = () => {
                                         />
                                     </div>
                                     {index !== steps.length - 1 && (
-                                        <div className="absolute top-16 bottom-0 left-8 w-0.5 translate-y-6 bg-sky-300" />
+                                        <div className="absolute top-16 -bottom-6 left-8 w-0.5 bg-sky-300" />
                                     )}
                                     <div>
                                         <h3 className="text-text-primary text-lg font-bold">
@@ -69,11 +69,10 @@ const ProductPage = () => {
                         const cardDetails = (
                             <>
                                 <div className="flex items-center gap-3">
-                                    <div className="border-border bg-surface-soft flex h-11 w-11 shrink-0 items-center justify-center rounded-full border text-sky-600">
-                                        <DynamicIcon
-                                            name={item.icon}
-                                            size={22}
-                                        />
+                                    <div className="border-border bg-surface-soft flex h-11 w-11 shrink-0 items-center justify-center rounded-full border text-sky-700">                                        <DynamicIcon
+                                        name={item.icon}
+                                        size={22}
+                                    />
                                     </div>
                                     <h3 className="text-text-primary text-base font-bold md:text-lg">
                                         {item.title}
@@ -82,7 +81,7 @@ const ProductPage = () => {
                                 <p className="text-text-secondary mt-3 text-sm leading-6">
                                     {item.description}
                                 </p>
-                                <span className="bg-primary-soft text-primary-dark mt-4 inline-flex rounded-full px-4 py-2 text-xs font-semibold">
+                                <span className="bg-primary-soft text-primary-dark mt-4 inline-flex rounded-full px-4 py-2 text-sm font-semibold">
                                     {item.category}
                                 </span>
                             </>

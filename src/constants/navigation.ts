@@ -1,6 +1,7 @@
 import { ANCHORS, SECTIONS } from "@/constants/routes";
+import { NavigationItem } from "@/types/types";
 
-export const navigation = [
+export const navigation: NavigationItem[] = [
     { label: "Home", href: ANCHORS.HERO, id: SECTIONS.HERO },
     { label: "About", href: ANCHORS.ABOUT, id: SECTIONS.ABOUT },
     {

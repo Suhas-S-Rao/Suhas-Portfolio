@@ -11,20 +11,16 @@ import { ANCHORS } from "@/constants/routes";
 
 const Header = () => {
     const [menuOpen, setMenuOpen] = useState<boolean>(false);
-
     const { activeSection, scrollToSection } = useSectionNavigation();
 
     useEffect(() => {
         const mediaQuery = window.matchMedia("(min-width: 1024px)");
-
         const handleBreakpointChange = () => {
             if (mediaQuery.matches) {
                 setMenuOpen(false);
             }
         };
-
         mediaQuery.addEventListener("change", handleBreakpointChange);
-
         return () => {
             mediaQuery.removeEventListener("change", handleBreakpointChange);
         };
@@ -32,7 +28,6 @@ const Header = () => {
 
     useEffect(() => {
         if (!menuOpen) return;
-
         const handleKeyDown = (event: KeyboardEvent) => {
             if (event.key === "Escape") {
                 setMenuOpen(false);

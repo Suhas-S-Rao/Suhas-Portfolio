@@ -10,8 +10,7 @@ const HeroPage = () => {
     return (
         <>
             <PageBackground src={hero.illustration} priority />
-            <div className="m-0 flex h-full max-w-2xl flex-col gap-10 p-10 sm:mx-auto sm:items-center sm:px-8 sm:pt-14 lg:mx-[clamp(2rem,7vw,6.25rem)] lg:items-start lg:gap-4 lg:px-10">
-                <BackgroundBlur>
+<div className="mx-auto flex h-full w-full max-w-2xl flex-col gap-6 px-5 py-8 sm:items-center sm:gap-8 sm:px-8 sm:py-10 lg:mx-[clamp(2rem,7vw,6.25rem)] lg:items-start lg:gap-4 lg:px-10 lg:py-10">                <BackgroundBlur>
                     <h1 className="text-text-primary text-3xl leading-[1.2] font-bold sm:text-4xl lg:text-5xl">
                         {hero.heading.map((line, index) => (
                             <span key={`${line}-${index}`} className="block">
