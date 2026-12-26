@@ -11,10 +11,6 @@
             "label": "Explore My Journey",
             "href": "/#experience"
         },
-        "secondaryButton": {
-            "label": "Download Resume",
-            "href": "/resume.pdf"
-        },
         "illustration": "/images/illustrations/hero-island.jpeg"
     },
     "roles": [

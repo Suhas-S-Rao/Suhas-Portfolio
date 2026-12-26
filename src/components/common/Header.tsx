@@ -67,13 +67,11 @@ const Header = () => {
 
                 {/* DESKTOP NAVIGATION */}
                 <nav className="hidden items-center gap-5 lg:flex xl:gap-8">
-                    <nav className="hidden items-center gap-5 lg:flex xl:gap-8">
-                        <NavigationLinks
-                            variant="desktop"
-                            activeSection={activeSection}
-                            onNavigate={handleNavigation}
-                        />
-                    </nav>
+                    <NavigationLinks
+                        variant="desktop"
+                        activeSection={activeSection}
+                        onNavigate={handleNavigation}
+                    />
                 </nav>
 
                 <ResumeButton variant="desktop" />
@@ -97,8 +95,7 @@ const Header = () => {
                             activeSection={activeSection}
                             onNavigate={handleNavigation}
                         />
-
-                        <ResumeButton variant="desktop" />
+                        <ResumeButton variant="mobile" onClick={() => setMenuOpen(false)} />
                     </div>
                 </nav>
             )}
