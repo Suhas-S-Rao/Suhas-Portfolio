@@ -39,7 +39,7 @@ const HeroPage = () => {
                             className="hocus:border-sky-400 hocus:text-sky-600 bg-surface inline-flex items-center gap-2 rounded-full border border-sky-200 px-5 py-3 text-sm font-semibold text-slate-700 transition"
                         >
                             <DynamicIcon name="download" size={16} />
-                            {hero.secondaryButton.label}
+                            Resume
                         </a>
                     </div>
                 </BackgroundBlur>

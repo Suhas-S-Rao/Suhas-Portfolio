@@ -49,7 +49,7 @@ export const homeSchema = z.object({
     hero: introSchema.omit({ title: true }).extend({
         heading: z.array(z.string()),
         primaryButton: buttonSchema,
-        secondaryButton: buttonSchema,
+        secondaryButton: buttonSchema.optional(),
     }),
     roles: z.array(infoCardSchema),
 }) satisfies z.ZodType<HomeData>;

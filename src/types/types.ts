@@ -27,7 +27,7 @@ export interface Button {
 export interface HomeHero extends Omit<Intro, "title"> {
     heading: string[];
     primaryButton: Button;
-    secondaryButton: Button;
+    secondaryButton?: Button;
 }
 
 export interface HomeData {
