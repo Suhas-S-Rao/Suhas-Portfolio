@@ -131,18 +131,9 @@ button:disabled {
 
 /* SCROLL BAR */
 
-main {
-    scrollbar-width: thin;
-    scrollbar-color: #7dd3fc #f0f9ff;
-}
 
 main::-webkit-scrollbar {
     width: 10px;
-}
-
-main::-webkit-scrollbar-track {
-    background: #ffffff;
-    border-left: 1px solid #e0f2fe;
 }
 
 main {

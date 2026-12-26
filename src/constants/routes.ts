@@ -1,7 +1,3 @@
-export const ROUTES = {
-    HOME: "/",
-} as const;
-
 export const SECTIONS = {
     HERO: "hero",
     ABOUT: "about",
