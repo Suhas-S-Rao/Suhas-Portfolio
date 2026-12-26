@@ -8,7 +8,7 @@
     "steps": [
         {
             "title": "Product Thinking",
-            "description": "Understand user needs and market opportunities.",
+            "description": "Understand business and user requirements.",
             "icon": "target"
         },
         {
@@ -18,7 +18,7 @@
         },
         {
             "title": "Roadmap",
-            "description": "Plan, prioritize and track progress.",
+            "description": "Prioritize features and coordinate delivery.",
             "icon": "calendar-check"
         },
         {
@@ -28,7 +28,7 @@
         },
         {
             "title": "Execution",
-            "description": "Deliver with focus, measure and iterate.",
+            "description": "Deliver features and iterate based on stakeholder needs.",
             "icon": "clipboard-check"
         }
     ],
@@ -63,7 +63,7 @@
             "title": "Rent Billing Software",
             "description": "Designed the billing workflows and architecture for a multi-tenant rent management system.",
             "category": "Desktop App",
-            "status": "Completed",
+            "status": "In Progress",
             "icon": "house",
             "href": "/projects/rent-billing"
         },

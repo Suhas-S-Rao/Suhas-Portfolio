@@ -23,7 +23,7 @@ const NavigationLinks = ({
             ? `rounded-lg px-3 py-2 text-sm whitespace-nowrap transition-colors ${
                   isActive
                       ? "bg-primary-soft font-bold text-sky-600"
-                      : "hocus:bg-surface-soft hocus:text-sky-600 text-text-secondary font-medium"
+                      : "hocus:bg-surface-soft hocus:text-white hocus:font-bold text-text-secondary font-medium"
               }`
             : `rounded-lg px-4 py-3 text-sm font-medium transition ${
                   isActive

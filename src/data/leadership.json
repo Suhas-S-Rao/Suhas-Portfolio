@@ -9,7 +9,7 @@
     "skills": [
         {
             "title": "Team Leadership",
-            "description": "Guide, support and inspire teams to achieve their best.",
+            "description": "Led and mentored four junior developers on My Doorstep.",
             "icon": "users"
         },
         {
@@ -34,7 +34,7 @@
         },
         {
             "title": "Cross-functional Collaboration",
-            "description": "Work with product, design and business for better outcomes.",
+            "description": "Collaborated with product owners, business stakeholders and cross-functional teams.",
             "icon": "send"
         }
     ]

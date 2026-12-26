@@ -14,10 +14,10 @@ const ExperiencePage = () => {
             <PageBackground src={intro.illustration} />
             <PageContainer>
                 <PageHeader title={intro.title} subtitle={intro.subtitle} />
-                {experiences.map((item) => (
+                {experiences.map((item, index) => (
                     <article
                         className="shadow-card border-border bg-surface/90 rounded-2xl border p-4 transition-shadow hover:shadow-md sm:p-5"
-                        key={item.company}
+                        key={item.company + "-" + index}
                     >
                         <div className="flex items-start justify-between gap-4">
                             <div className="min-w-0">

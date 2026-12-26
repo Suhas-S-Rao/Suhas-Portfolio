@@ -16,7 +16,7 @@ const NotFound = () => {
 
             <Link
                 href="/"
-                className="mt-6 rounded-lg bg-sky-600 px-6 py-3 text-sm font-medium text-white transition-colors hocus:bg-sky-700"
+                className="hocus:bg-sky-700 mt-6 rounded-lg bg-sky-600 px-6 py-3 text-sm font-medium text-white transition-colors"
             >
                 Back to Home
             </Link>

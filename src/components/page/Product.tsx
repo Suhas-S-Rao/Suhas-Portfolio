@@ -69,10 +69,11 @@ const ProductPage = () => {
                         const cardDetails = (
                             <>
                                 <div className="flex items-center gap-3">
-                                    <div className="border-border bg-surface-soft flex h-11 w-11 shrink-0 items-center justify-center rounded-full border text-sky-700">                                        <DynamicIcon
-                                        name={item.icon}
-                                        size={22}
-                                    />
+                                    <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-sky-200 text-sky-700">
+                                        <DynamicIcon
+                                            name={item.icon}
+                                            size={22}
+                                        />
                                     </div>
                                     <h3 className="text-text-primary text-base font-bold md:text-lg">
                                         {item.title}

@@ -4,7 +4,9 @@ const Footer = () => {
     return (
         <footer className="border-t border-sky-100 bg-white px-6 py-8">
             <div className="mx-auto flex max-w-7xl flex-col items-center gap-3 text-center">
-                <div className="flex h-10 w-10 items-center justify-center rounded-full bg-sky-100 text-sky-700">                    <CodeXml size={20} />
+                <div className="flex h-10 w-10 items-center justify-center rounded-full bg-sky-100 text-sky-700">
+                    {" "}
+                    <CodeXml size={20} />
                 </div>
                 <h3 className="text-base font-semibold text-slate-800">
                     Suhas S Rao

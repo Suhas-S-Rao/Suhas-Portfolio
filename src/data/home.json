@@ -1,12 +1,12 @@
 {
     "hero": {
         "heading": [
-            "Software Developer",
-            "Technical Lead",
-            "Aspiring Product Manager"
+            "Senior Software Analyst",
+            "Full-Stack Engineer",
+            "Technical Leadership"
         ],
         "subtitle": "Turning ideas into real-world solutions.",
-        "description": "I build scalable software, lead high-performing teams, and drive product success through technology, collaboration and a mindset of continuous learning.",
+        "description": "6+ years of enterprise experience across software engineering, technical delivery and stakeholder collaboration at Accenture and Capgemini.",
         "primaryButton": {
             "label": "Explore My Journey",
             "href": "/#experience"

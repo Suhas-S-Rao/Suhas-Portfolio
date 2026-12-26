@@ -1,3 +1,3 @@
 export const ASSETS = {
-    RESUME: "/resume.pdf",
+    RESUME: "/files/resume.pdf",
 } as const;

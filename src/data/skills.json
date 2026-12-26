@@ -9,40 +9,75 @@
         {
             "title": "Languages",
             "icon": "code",
-            "skills": ["Java", "Python", "TypeScript", "SQL"]
+            "skills": ["JavaScript", "TypeScript", "C#", "Python", "SQL"]
         },
         {
             "title": "Frontend",
             "icon": "settings",
-            "skills": ["React", "Next.js", "HTML", "CSS", "Tailwind CSS"]
+            "skills": [
+                "React.js",
+                "Angular",
+                "HTML5",
+                "CSS3",
+                "Tailwind CSS",
+                "Bootstrap"
+            ]
         },
         {
             "title": "Backend",
             "icon": "server",
-            "skills": ["Node.js", "FastAPI", "Express.js"]
+            "skills": ["Node.js", ".NET", "Python", "REST APIs"]
         },
         {
             "title": "Databases",
             "icon": "database",
-            "skills": ["SQLite", "PostgreSQL", "MongoDB"]
+            "skills": ["MySQL", "PostgreSQL", "SQLite", "SQL Server"]
         },
         {
             "title": "Tools & DevOps",
             "icon": "workflow",
-            "skills": ["Git", "Docker", "AWS", "Linux", "Postman"]
+            "skills": ["AWS", "Azure DevOps", "Git", "GitHub", "CI/CD"]
         },
         {
             "title": "Methodologies",
             "icon": "shield-check",
-            "skills": ["Agile", "Scrum", "CI/CD", "Jira", "Confluence"]
+            "skills": [
+                "Agile Scrum",
+                "SDLC",
+                "Sprint Planning",
+                "Release Management"
+            ]
+        },
+        {
+            "title": "Tools",
+            "icon": "wrench",
+            "skills": [
+                "VS Code",
+                "Postman",
+                "PgAdmin",
+                "Adobe Illustrator",
+                "MS Office"
+            ]
         }
     ],
     "skills": [
-        { "title": "Team Leadership" },
-        { "title": "Mentoring" },
-        { "title": "Project Management" },
-        { "title": "Product Strategy" },
-        { "title": "Communication" },
-        { "title": "Problem Solving" }
+        {
+            "title": "Technical Leadership"
+        },
+        {
+            "title": "Team Mentoring"
+        },
+        {
+            "title": "Project & Delivery Management"
+        },
+        {
+            "title": "Stakeholder Management"
+        },
+        {
+            "title": "Risk & Release Management"
+        },
+        {
+            "title": "Business Analytics"
+        }
     ]
 }

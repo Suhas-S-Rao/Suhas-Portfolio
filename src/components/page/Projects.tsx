@@ -36,11 +36,10 @@ const ProjectsPage = () => {
                             key={category}
                             type="button"
                             onClick={() => setActiveCategory(category)}
-                            className={`rounded-full border px-7 py-3 text-sm font-medium transition duration-300 ${
-                                activeCategory === category
-                                    ? "bg-primary-dark border-sky-500 text-white shadow-lg shadow-sky-200"
-                                    : "hocus:bg-surface bg-surface/50 text-text-secondary border-white/80 backdrop-blur-md"
-                            }`}
+                            className={`rounded-full border px-7 py-3 text-sm font-medium transition duration-300 ${activeCategory === category
+                                ? "bg-primary-dark border-sky-500 text-white shadow-lg shadow-sky-200"
+                                : "hocus:bg-surface bg-surface/50 text-text-secondary border-white/80 backdrop-blur-md"
+                                }`}
                         >
                             {category}
                         </button>
@@ -66,7 +65,7 @@ const ProjectsPage = () => {
                                 <p className="text-text-secondary max-w-xl text-sm leading-7 sm:text-base">
                                     {project.description}
                                 </p>
-                                {project.features && (
+                                {project.features && project.features.length > 0 && (
                                     <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
                                         {project.features.map((feature) => (
                                             <div
@@ -81,10 +80,16 @@ const ProjectsPage = () => {
                                         ))}
                                     </div>
                                 )}
-                                <div className="flex flex-wrap gap-3">
-                                    <Tag size="sm">{project.status}</Tag>
-                                    <Tag size="sm">{project.year}</Tag>
-                                </div>
+                                {(project.status || project.year) &&
+                                    <div className="flex flex-wrap gap-3">
+                                        {project.status &&
+                                            <Tag size="sm">{project.status}</Tag>
+                                        }
+                                        {project.year &&
+                                            <Tag size="sm">{project.year}</Tag>
+                                        }
+                                    </div>
+                                }
 
                                 <div className="space-y-3">
                                     <h3 className="text-text-primary text-sm font-semibold">

@@ -39,6 +39,7 @@ import {
     UserRound,
     Users,
     Workflow,
+    Wrench,
 } from "lucide-react";
 export const ICONS = {
     "arrow-left": ArrowLeft,
@@ -54,7 +55,6 @@ export const ICONS = {
     cog: Cog,
     compass: Compass,
     database: Database,
-    diamond: Diamond,
     download: Download,
     "folder-code": FolderCode,
     github: Github,
@@ -81,6 +81,7 @@ export const ICONS = {
     "user-round": UserRound,
     users: Users,
     workflow: Workflow,
+    wrench: Wrench,
 } satisfies Record<string, LucideIcon>;
 
 export type IconKey = keyof typeof ICONS;

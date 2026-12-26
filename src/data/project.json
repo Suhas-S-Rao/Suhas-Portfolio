@@ -8,10 +8,17 @@
     "categories": ["Desktop", "Web", "Others"],
     "projects": [
         {
-            "title": "Deyaka Invoice System",
+            "title": "Deyaka Invoice Software",
             "category": "Desktop",
-            "description": "A desktop application for auditors to manage clients, create invoices and generate reports. Works completely offline with an embedded SQLite database.",
-            "technologies": ["Desktop App", "Electron", "SQLite"],
+            "description": "Offline desktop billing application for client management, product and service catalogue, invoicing and payment tracking.",
+            "technologies": [
+                "Electron",
+                "React",
+                "TypeScript",
+                "Tailwind CSS",
+                "Node.js",
+                "SQLite"
+            ],
             "image": "/images/projects/deyaka.png",
             "primaryButton": {
                 "label": "View Details",
@@ -19,25 +26,34 @@
             },
             "features": [
                 "Client Management",
-                "Billing & Invoices",
-                "Reports & Analytics",
-                "Offline & Private"
+                "Product & Service Catalogue",
+                "Invoice Generation",
+                "Payment Tracking",
+                "Offline Access"
             ],
             "status": "Completed",
             "year": "2026",
             "responsibilities": [
-                "Designed and developed the offline desktop application.",
-                "Implemented client management and invoice generation.",
-                "Integrated SQLite for local data storage.",
-                "Implemented reporting functionality."
+                "Gathered requirements and designed the UI/UX independently.",
+                "Developed, tested and packaged an offline desktop billing application.",
+                "Implemented client management, product and service catalogue, invoicing and payment tracking."
             ],
-            "outcomes": []
+            "outcomes": [
+                "Standalone desktop application that does not require an internet connection."
+            ]
         },
         {
             "title": "Rent Billing Software",
             "category": "Desktop",
             "description": "Manage houses, owners, tenants, agreements and rent collection with a dedicated billing system.",
-            "technologies": ["Desktop App", "Electron", "SQLite"],
+            "technologies": [
+                "Electron",
+                "React",
+                "TypeScript",
+                "Tailwind CSS",
+                "Node.js",
+                "SQLite"
+            ],
             "image": "/images/projects/rent-billing.png",
             "primaryButton": {
                 "label": "View Details",
@@ -58,7 +74,7 @@
             "title": "Academic Profile Website",
             "category": "Web",
             "description": "Personal academic website with an admin panel for Dr. Chandan H R, showcasing research, publications and academic activities.",
-            "technologies": ["Web App", "React", "TypeScript"],
+            "technologies": ["React", "TypeScript", "Tailwind CSS", "AWS"],
             "image": "/images/projects/academic-profile.png",
             "primaryButton": {
                 "label": "View Details",
@@ -67,11 +83,144 @@
             "status": "Completed",
             "year": "2026",
             "responsibilities": [
-                "Designed and developed a responsive academic website.",
-                "Developed an admin panel for content management.",
-                "Implemented research and publication management.",
-                "Developed gallery and contact modules.",
-                "Integrated frontend components with backend APIs."
+                "Designed a responsive academic website.",
+                "Developed reusable components and dynamic content functionality.",
+                "Focused on SEO, accessibility and mobile responsiveness.",
+                "Deployed and maintained the application on AWS."
+            ],
+            "outcomes": [],
+            "features": [
+                "Academic Profile",
+                "Research Interests",
+                "Publications",
+                "Content Management"
+            ]
+        },
+        {
+            "title": "My Doorstep",
+            "category": "Web",
+            "description": "Royal Mail employee benefits and rewards platform.",
+            "technologies": [".NET (C#)", "React", "TypeScript", "Semantic UI"],
+            "image": "/",
+            "primaryButton": {
+                "label": "View Details",
+                "href": "#"
+            },
+            "features": ["Employee Benefits", "Rewards", "Reporting"],
+            "status": "Completed",
+            "year": "Feb 2023 - Apr 2025",
+            "responsibilities": [
+                "Contributed to Phase 1 and owned Phase 2 delivery.",
+                "Led and mentored four junior developers.",
+                "Collaborated with stakeholders on requirements and prioritization."
+            ],
+            "outcomes": ["Delivered Phase 2 on schedule."]
+        },
+        {
+            "title": "Outdoor Route Optimization",
+            "category": "Web",
+            "description": "Royal Mail collection and delivery reporting platform supporting 125,000+ collection points and over 11 million posts and parcels.",
+            "technologies": [
+                ".NET (C#)",
+                "React",
+                "TypeScript",
+                "SQL Server",
+                "GCP"
+            ],
+            "image": "/",
+            "primaryButton": {
+                "label": "View Details",
+                "href": "#"
+            },
+            "features": [
+                "Real-time Visit Updates",
+                "Sorting and Filtering",
+                "Collection and Delivery Reports"
+            ],
+            "status": "Completed",
+            "year": "Feb 2023 - Apr 2025",
+            "responsibilities": [
+                "Built responsive interfaces and integrated backend APIs.",
+                "Implemented SQL Server synchronization with GCP.",
+                "Supported release activities in a 30-member team."
+            ],
+            "outcomes": []
+        },
+        {
+            "title": "Enterprise Project Tracking & Reporting Platform",
+            "category": "Web",
+            "description": "Internal Accenture platform for tracking 350+ active projects.",
+            "technologies": [".NET (C#)", "Angular", "Bootstrap"],
+            "image": "/",
+            "primaryButton": {
+                "label": "View Details",
+                "href": "#"
+            },
+            "features": [
+                "Project Governance",
+                "Operational Reporting",
+                "Project Health and Risk Tracking"
+            ],
+            "status": "Completed",
+            "year": "Nov 2020 - Feb 2023",
+            "responsibilities": [
+                "Developed frontend modules, backend services and REST API integrations.",
+                "Built dashboards for project health, milestones and risks.",
+                "Participated in sprint planning, code reviews and releases."
+            ],
+            "outcomes": [
+                "Supported 350+ active projects.",
+                "Reduced manual reporting effort by 80%."
+            ]
+        },
+        {
+            "title": "Research Laboratory Website",
+            "category": "Web",
+            "description": "Responsive website and content management dashboard for an academic research laboratory.",
+            "technologies": ["React", "Python", "Semantic UI", "AWS"],
+            "image": "/",
+            "primaryButton": {
+                "label": "View Details",
+                "href": "#"
+            },
+            "features": [
+                "Research Areas",
+                "Publications",
+                "Patents",
+                "Facilities",
+                "Projects",
+                "Team Members",
+                "Admin Dashboard"
+            ],
+            "status": "Completed",
+            "year": "2023",
+            "responsibilities": [
+                "Built a secure admin dashboard.",
+                "Integrated Python backend services.",
+                "Deployed and maintained on AWS."
+            ],
+            "outcomes": []
+        },
+        {
+            "title": "Personal Portfolio Website",
+            "category": "Web",
+            "description": "Responsive portfolio showcasing projects, skills and professional experience.",
+            "technologies": ["HTML5", "CSS3", "JavaScript", "AWS"],
+            "image": "/",
+            "primaryButton": {
+                "label": "Visit Website",
+                "href": "https://www.suhassrao.in"
+            },
+            "features": [
+                "Responsive Design",
+                "Project Showcase",
+                "Technical Skills",
+                "Professional Experience"
+            ],
+            "status": "Completed",
+            "year": "2026",
+            "responsibilities": [
+                "Designed a responsive, fast-loading interface."
             ],
             "outcomes": []
         }

@@ -95,7 +95,10 @@ const Header = () => {
                             activeSection={activeSection}
                             onNavigate={handleNavigation}
                         />
-                        <ResumeButton variant="mobile" onClick={() => setMenuOpen(false)} />
+                        <ResumeButton
+                            variant="mobile"
+                            onClick={() => setMenuOpen(false)}
+                        />
                     </div>
                 </nav>
             )}

@@ -29,11 +29,12 @@ const InfoCard = ({ details, background = "white" }: InfoCardProps) => {
             className={`flex w-full items-center gap-3 rounded-xl border p-4 transition duration-300 hover:-translate-y-1 hover:shadow-lg sm:p-5 ${backgroundStyles[background]}`}
         >
             {details.icon && (
-                <div className="bg-primary-soft flex h-14 w-14 shrink-0 items-center justify-center rounded-xl text-sky-700">                    <DynamicIcon
-                    name={details.icon}
-                    size={22}
-                    strokeWidth={2}
-                />
+                <div className="bg-primary-soft flex h-14 w-14 shrink-0 items-center justify-center rounded-xl text-sky-700">
+                    <DynamicIcon
+                        name={details.icon}
+                        size={22}
+                        strokeWidth={2}
+                    />
                 </div>
             )}
             <div className="flex flex-col justify-center gap-1">
@@ -47,8 +48,9 @@ const InfoCard = ({ details, background = "white" }: InfoCardProps) => {
                 )}
                 {details.note && (
                     <p
-                        className={`text-sm ${isDark ? "text-slate-400" : "text-text-muted"
-                            }`}
+                        className={`text-sm ${
+                            isDark ? "text-slate-400" : "text-text-muted"
+                        }`}
                     >
                         {details.note}
                     </p>

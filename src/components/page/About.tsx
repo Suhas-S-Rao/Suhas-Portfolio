@@ -28,7 +28,11 @@ const AboutPage = () => {
                 />
                 <div className="grid grid-cols-1 gap-3 sm:grid-cols-3 sm:gap-4">
                     {highlights.map((item) => (
-                        <InfoCard key={item.title} details={item} />
+                        <InfoCard
+                            key={item.title}
+                            details={item}
+                            background="blur"
+                        />
                     ))}
                 </div>
                 <SectionHeader title="My Journey" />
@@ -69,7 +73,11 @@ const AboutPage = () => {
                 <SectionHeader title="Education" />
                 <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4">
                     {education.map((item) => (
-                        <InfoCard key={item.title} details={item} />
+                        <InfoCard
+                            key={item.title}
+                            details={item}
+                            background="blur"
+                        />
                     ))}
                 </div>
             </PageContainer>

@@ -8,50 +8,76 @@
     "experiences": [
         {
             "company": "Capgemini",
-            "role": "Senior Software Analyst",
+            "role": "Software Consultant",
             "location": "Bengaluru, India",
             "period": "May 2025 - Oct 2025",
             "logo": "/images/companies/capgemini.svg",
             "responsibilities": [
-                "Worked on enterprise applications using Java, Spring Boot and React.",
-                "Collaborated with product owners and business stakeholders.",
-                "Mentored junior developers and conducted code reviews.",
-                "Contributed to sprint planning, release activities and CI/CD."
+                "Completed enterprise onboarding and architecture walkthroughs.",
+                "Participated in technical knowledge transfer.",
+                "Strengthened understanding of enterprise agile delivery standards."
+            ]
+        },
+
+        {
+            "company": "Accenture",
+            "role": "Senior Software Engineering Analyst",
+            "location": "Bengaluru, India",
+            "period": "Nov 2024 - Apr 2025",
+            "logo": "/images/companies/accenture.svg",
+            "responsibilities": [
+                "Led enterprise application development for Royal Mail.",
+                "Acted as technical liaison between product owners and offshore teams, reducing requirement-related defects by 25%.",
+                "Conducted code reviews and mentored junior developers.",
+                "Managed CI/CD pipelines, deployments and release activities.",
+                "Integrated RESTful APIs with backend services."
             ]
         },
         {
             "company": "Accenture",
-            "role": "Software Engineer",
+            "role": "Software Engineering Analyst",
             "location": "Bengaluru, India",
-            "period": "Nov 2020 - Apr 2025",
+            "period": "Nov 2021 - Nov 2024",
             "logo": "/images/companies/accenture.svg",
             "responsibilities": [
-                "Developed and maintained scalable web applications.",
-                "Worked with cross-functional teams for feature delivery.",
-                "Improved system performance and automated workflows.",
-                "Gained experience in agile methodology and DevOps practices."
+                "Designed reusable React and TypeScript components for Royal Mail.",
+                "Coordinated cross-functional squads and supported sprint execution.",
+                "Resolved 50+ production incidents with under 2 hours average resolution time.",
+                "Developed dashboards supporting 350+ projects, reducing manual reporting effort by 80%."
+            ]
+        },
+        {
+            "company": "Accenture",
+            "role": "Software Engineering Associate",
+            "location": "Bengaluru, India",
+            "period": "Nov 2020 - Nov 2021",
+            "logo": "/images/companies/accenture.svg",
+            "responsibilities": [
+                "Developed Angular, TypeScript, C# and REST API applications.",
+                "Participated in the full SDLC within agile teams.",
+                "Collaborated with senior engineers on architecture and delivery."
             ]
         }
     ],
     "achievements": [
         {
-            "title": "5+",
-            "description": "Projects Delivered",
+            "title": "350+",
+            "description": "Projects Supported",
             "icon": "briefcase-business"
         },
         {
-            "title": "10+",
-            "description": "Team Members Mentored",
+            "title": "10",
+            "description": "Mentored Junior Developers",
             "icon": "users"
         },
         {
-            "title": "2",
-            "description": "Product Initiatives",
+            "title": "50+",
+            "description": "Production Incidents Resolved",
             "icon": "package"
         },
         {
-            "title": "End-to-End",
-            "description": "Delivery Ownership",
+            "title": "99.9%",
+            "description": "System Uptime Across Release Cycles",
             "icon": "check"
         }
     ]

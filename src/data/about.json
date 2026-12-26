@@ -2,7 +2,7 @@
     "intro": {
         "title": "About Me",
         "subtitle": "A builder, a learner, a problem solver.",
-        "description": "I'm Suhas S Rao, a Software Developer, Technical Lead and aspiring Product Manager with 6+ years of experience in building scalable solutions, leading teams and solving product challenges.",
+        "description": "I'm Suhas S Rao, a Senior Software Analyst and Full-Stack Engineer with 6+ years of enterprise experience across software engineering, technical delivery and stakeholder collaboration.",
         "illustration": "/images/illustrations/about.jpeg",
         "quote": "Technology is not just about code, it's about people, problems and possibilities."
     },
@@ -25,32 +25,42 @@
     ],
     "journey": [
         {
-            "period": "Nov 2020 - Apr 2025",
-            "role": "Software Developer",
-            "description": "Built and maintained enterprise applications at Accenture."
+            "period": "Nov 2020 - Nov 2021",
+            "role": "Software Engineering Associate",
+            "description": "Developed enterprise applications at Accenture using Angular, TypeScript, C# and REST APIs."
+        },
+        {
+            "period": "Nov 2021 - Nov 2024",
+            "role": "Software Engineering Analyst",
+            "description": "Delivered enterprise applications and reusable components, coordinated delivery and resolved production incidents at Accenture."
+        },
+        {
+            "period": "Nov 2024 - Apr 2025",
+            "role": "Senior Software Engineering Analyst",
+            "description": "Led development, mentored developers and managed release activities at Accenture for Royal Mail Group."
         },
         {
             "period": "May 2025 - Oct 2025",
-            "role": "Senior Software Analyst",
-            "description": "Worked on complex platforms, mentored junior developers and owned delivery quality at Capgemini."
+            "role": "Software Consultant",
+            "description": "Completed enterprise onboarding and architecture walkthroughs at Capgemini."
         },
         {
-            "period": "Nov 2025 - Present",
-            "role": "Freelancing & MBA Completion",
-            "description": "Focused on freelance software development, completing my MBA and transitioning into technical leadership and product management."
+            "period": "Oct 2025 - Present",
+            "role": "Professional Development",
+            "description": "MBA in Data Science & Business Analytics and independent full-stack development."
         }
     ],
     "education": [
         {
             "title": "MBA",
-            "description": "Data Science & Business Analytics",
-            "note": "Completed",
+            "description": "Data Science & Business Analytics, University of Mysuru",
+            "note": "2026 | 8.42 / 10",
             "icon": "graduation-cap"
         },
         {
-            "title": "B.Tech",
-            "description": "Computer Science & Engineering",
-            "note": "2018",
+            "title": "B.E.",
+            "description": "Mechanical Engineering, Malnad College of Engineering, VTU",
+            "note": "2020 | 8.02 / 10",
             "icon": "graduation-cap"
         }
     ]
